@@ -1,0 +1,783 @@
+{
+  "date": "2026-12-02",
+  "compared": {
+    "from": "2026-11-30",
+    "to": "2026-12-02"
+  },
+  "total": 30,
+  "layers": {
+    "conservation_lands": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "key": "032900000040",
+          "label": "Colbert-Cameron Mitigation Bank",
+          "fields": {
+            "ConservationArea": {
+              "from": 392048.15838864,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 9.00022329,
+              "to": 8.88494403
+            },
+            "Shape.STArea()": {
+              "from": 391929.3255165,
+              "to": 387028.1618
+            },
+            "Shape.STLength()": {
+              "from": 3602.459754206038,
+              "to": 3570.6628678236816
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "033700000020",
+          "label": "Colbert-Cameron Mitigation Bank",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 39998462.43280704,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 918.24202082,
+              "to": 920.81323995
+            },
+            "Shape.STArea()": {
+              "from": 39998503.808952,
+              "to": 40110624.7324
+            },
+            "Shape.STLength()": {
+              "from": 25644.436041548015,
+              "to": 25760.077956862264
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "130100000010",
+          "label": "Buck Lake Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 16136345.97287175,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 370.44101282,
+              "to": 367.91125053
+            },
+            "Shape.STArea()": {
+              "from": 16136738.339213,
+              "to": 16026214.0733
+            },
+            "Shape.STLength()": {
+              "from": 22232.57866255638,
+              "to": 22107.944590284053
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "130200000010",
+          "label": "Buck Lake Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 4028760.82216846,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 92.48799213,
+              "to": 93.34025727
+            },
+            "Shape.STArea()": {
+              "from": 4028813.2719885,
+              "to": 4065901.6067
+            },
+            "Shape.STLength()": {
+              "from": 8326.099070117314,
+              "to": 8363.524941638996
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "130200000030",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 2172348.05555102,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 49.87044869,
+              "to": 49.49891298
+            },
+            "Shape.STArea()": {
+              "from": 2172348.055551,
+              "to": 2156172.6494
+            },
+            "Shape.STLength()": {
+              "from": 7131.788973618672,
+              "to": 7091.529658667178
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "130300000010",
+          "label": "Buck Lake Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 6477978.92106044,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 148.71452785,
+              "to": 150.80670243
+            },
+            "Shape.STArea()": {
+              "from": 6477958.35539,
+              "to": 6569139.95795
+            },
+            "Shape.STLength()": {
+              "from": 12351.376393746046,
+              "to": 12380.385614344912
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "130300000020",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 20182783.40766545,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 463.33480576,
+              "to": 456.28010796
+            },
+            "Shape.STArea()": {
+              "from": 20182634.7065195,
+              "to": 19875561.50295
+            },
+            "Shape.STLength()": {
+              "from": 37936.44063029055,
+              "to": 37519.058316720846
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "130400000010",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 2531012.53318617,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 58.10428506,
+              "to": 61.45178563
+            },
+            "Shape.STArea()": {
+              "from": 2531042.4767045,
+              "to": 2676839.78205
+            },
+            "Shape.STLength()": {
+              "from": 27273.934155957228,
+              "to": 27407.952660912328
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "130900000010",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 1883729.59357398,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 43.24465401,
+              "to": 43.25286612
+            },
+            "Shape.STArea()": {
+              "from": 1883713.9548555,
+              "to": 1884094.84835
+            },
+            "Shape.STLength()": {
+              "from": 23058.606553533915,
+              "to": 23448.007813313496
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "131000000010",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 23435926.21173268,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 538.01698705,
+              "to": 539.44133164
+            },
+            "Shape.STArea()": {
+              "from": 23435950.0638135,
+              "to": 23498064.40605
+            },
+            "Shape.STLength()": {
+              "from": 41272.149087529346,
+              "to": 41235.738346374346
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "131100000020",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 23757524.57782243,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 545.39989918,
+              "to": 540.34048956
+            },
+            "Shape.STArea()": {
+              "from": 23757524.560176,
+              "to": 23537231.72515
+            },
+            "Shape.STLength()": {
+              "from": 19455.446730853935,
+              "to": 19346.382769245636
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "131200000010",
+          "label": "Buck Lake Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 23268196.74252443,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 534.16643286,
+              "to": 530.55907985
+            },
+            "Shape.STArea()": {
+              "from": 23268317.342595,
+              "to": 23111153.51815
+            },
+            "Shape.STLength()": {
+              "from": 19215.657991485525,
+              "to": 19120.281162319417
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "131200000020",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 3815366.93844705,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 87.58912305,
+              "to": 89.37291281
+            },
+            "Shape.STArea()": {
+              "from": 3815286.2912465,
+              "to": 3893084.0822
+            },
+            "Shape.STLength()": {
+              "from": 9490.21581994242,
+              "to": 9569.639676531622
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "131300000020",
+          "label": "Buck Lake Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 2038190.21621378,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 46.79059617,
+              "to": 47.15384997
+            },
+            "Shape.STArea()": {
+              "from": 2037796.981901,
+              "to": 2044993.68665
+            },
+            "Shape.STLength()": {
+              "from": 6771.7964878112625,
+              "to": 6801.813642937027
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "131300000030",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 25153276.27664644,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 577.44207737,
+              "to": 580.92972164
+            },
+            "Shape.STArea()": {
+              "from": 25152634.206597,
+              "to": 25316931.72135
+            },
+            "Shape.STLength()": {
+              "from": 21227.902966204674,
+              "to": 21323.248464814817
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "131400000010",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 27475262.40311981,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 630.74775722,
+              "to": 614.82349873
+            },
+            "Shape.STArea()": {
+              "from": 27474989.583602,
+              "to": 26781711.60455
+            },
+            "Shape.STLength()": {
+              "from": 21519.16492119933,
+              "to": 21039.648689582737
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "131500000010",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 11454256.88452311,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 262.95460748,
+              "to": 274.3823258
+            },
+            "Shape.STArea()": {
+              "from": 11454506.3446895,
+              "to": 11952094.1118
+            },
+            "Shape.STLength()": {
+              "from": 37714.53393839878,
+              "to": 39000.17978137074
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "132200000010",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 9289825.51698816,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 213.26590166,
+              "to": 242.76914253
+            },
+            "Shape.STArea()": {
+              "from": 9289756.643566,
+              "to": 10575023.8488
+            },
+            "Shape.STLength()": {
+              "from": 49845.82268642118,
+              "to": 48792.37750196623
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "132300000010",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 27942458.38211787,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 641.47314399,
+              "to": 611.4807198
+            },
+            "Shape.STArea()": {
+              "from": 27942599.465492,
+              "to": 26636100.1544
+            },
+            "Shape.STLength()": {
+              "from": 21144.831064694245,
+              "to": 20650.356440833635
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "132400000010",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 27991259.84357344,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 642.59347587,
+              "to": 651.37316168
+            },
+            "Shape.STArea()": {
+              "from": 27990983.734323,
+              "to": 28373814.92285
+            },
+            "Shape.STLength()": {
+              "from": 21163.009416541376,
+              "to": 21306.995575689278
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "132500000010",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 9783033.12379664,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 224.58843563,
+              "to": 224.11743884
+            },
+            "Shape.STArea()": {
+              "from": 9782886.1351755,
+              "to": 9762555.6359
+            },
+            "Shape.STLength()": {
+              "from": 14282.393499109738,
+              "to": 14269.066005628376
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "132500000020",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 18181806.8562414,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 417.3985212,
+              "to": 430.13700468
+            },
+            "Shape.STArea()": {
+              "from": 18181806.8562415,
+              "to": 18736767.92365
+            },
+            "Shape.STLength()": {
+              "from": 17459.345416030446,
+              "to": 17664.186755550854
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "132600000010",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 27981764.73778003,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 642.37549736,
+              "to": 603.17773054
+            },
+            "Shape.STArea()": {
+              "from": 27981765.48962,
+              "to": 26274421.94225
+            },
+            "Shape.STLength()": {
+              "from": 21045.27327837431,
+              "to": 20514.05335174914
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "132700000010",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 3366522.98248688,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 77.28504244,
+              "to": 113.37255714
+            },
+            "Shape.STArea()": {
+              "from": 3366070.6391635,
+              "to": 4938508.5889
+            },
+            "Shape.STLength()": {
+              "from": 39322.774064527344,
+              "to": 41092.37315068017
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "133400000010",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 137557.1828525,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 3.15789103,
+              "to": 2.88037192
+            },
+            "Shape.STArea()": {
+              "from": 137614.350447,
+              "to": 125469.00085
+            },
+            "Shape.STLength()": {
+              "from": 3458.9579837328606,
+              "to": 3128.5240002533096
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "133500000010",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 14431137.03231107,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 331.29464548,
+              "to": 319.46230819
+            },
+            "Shape.STArea()": {
+              "from": 14431079.028657,
+              "to": 13915778.1447
+            },
+            "Shape.STLength()": {
+              "from": 71610.94121610423,
+              "to": 69978.10841944873
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "133600000010",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 8474453.51987585,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 194.54746138,
+              "to": 193.8919232
+            },
+            "Shape.STArea()": {
+              "from": 8474956.797724,
+              "to": 8445932.17445
+            },
+            "Shape.STLength()": {
+              "from": 19137.338801353577,
+              "to": 19299.732507079705
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "133600000130",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 18814570.80218925,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 431.9248407,
+              "to": 445.25645366
+            },
+            "Shape.STArea()": {
+              "from": 18814365.565456,
+              "to": 19395371.1214
+            },
+            "Shape.STLength()": {
+              "from": 21956.670803787794,
+              "to": 22154.536561917157
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "133600000140",
+          "label": "Seminole Ranch Conservation Area",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 1632788.55280701,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 37.48381735,
+              "to": 38.05321007
+            },
+            "Shape.STArea()": {
+              "from": 1632822.3258395,
+              "to": 1657597.8305
+            },
+            "Shape.STLength()": {
+              "from": 5136.337168261058,
+              "to": 5186.333301288064
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "133700000010",
+          "label": "Farmton Greenkey",
+          "fields": {
+            "ConservationArea": {
+              "from": 12545387.96427604,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 288.00363053,
+              "to": 283.01320814
+            },
+            "Shape.STArea()": {
+              "from": 12545329.708107,
+              "to": 12328055.34665
+            },
+            "Shape.STLength()": {
+              "from": 14398.283791898488,
+              "to": 14273.486001856345
+            }
+          },
+          "geometry_changed": true
+        }
+      ],
+      "rekeyed": []
+    }
+  }
+}
