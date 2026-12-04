@@ -1,0 +1,1002 @@
+{
+  "date": "2026-12-04",
+  "compared": {
+    "from": "2026-12-03",
+    "to": "2026-12-04"
+  },
+  "total": 43,
+  "layers": {
+    "conservation_lands": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "key": "223200010010",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 185.0975486,
+              "to": 183.81279276
+            },
+            "Shape.STArea()": {
+              "from": 8062849.2169685,
+              "to": 8006885.25255
+            },
+            "Shape.STLength()": {
+              "from": 28507.150382787102,
+              "to": 28475.040528665213
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "223200010011",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 29965.52074401,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.68791645,
+              "to": 0.68873095
+            },
+            "Acquisition_Area": {
+              "from": " ",
+              "to": null
+            },
+            "Shape.STArea()": {
+              "from": 29965.5393225,
+              "to": 30001.12035
+            },
+            "Shape.STLength()": {
+              "from": 799.5389798067786,
+              "to": 800.0106107885341
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "223200010012",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 30189.02325803,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.69304738,
+              "to": 0.68870317
+            },
+            "Acquisition_Area": {
+              "from": " ",
+              "to": null
+            },
+            "Shape.STArea()": {
+              "from": 30189.023258,
+              "to": 29999.9103
+            },
+            "Shape.STLength()": {
+              "from": 801.3240828071677,
+              "to": 800.0050014647937
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "223200010013",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 29828.06157148,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.68476081,
+              "to": 0.68867981
+            },
+            "Acquisition_Area": {
+              "from": " ",
+              "to": null
+            },
+            "Shape.STArea()": {
+              "from": 29828.0615715,
+              "to": 29998.89255
+            },
+            "Shape.STLength()": {
+              "from": 798.80807666067,
+              "to": 799.992019313188
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "223200030010",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 495973.37083304,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 11.38602743,
+              "to": 11.5742937
+            },
+            "Acquisition_Area": {
+              "from": " ",
+              "to": null
+            },
+            "Shape.STArea()": {
+              "from": 496041.4947085,
+              "to": 504176.23355
+            },
+            "Shape.STLength()": {
+              "from": 4312.325512945554,
+              "to": 4346.161817688408
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "223200030020",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ALIASNAME": {
+              "from": "Currin",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 271402.77537096,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 6.23057532,
+              "to": 5.82522576
+            },
+            "Acquisition_Area": {
+              "from": " ",
+              "to": null
+            },
+            "Shape.STArea()": {
+              "from": 271402.775371,
+              "to": 253746.8339
+            },
+            "Shape.STLength()": {
+              "from": 2251.166797590624,
+              "to": 2149.986471602685
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "223200030030",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 181046.60703996,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 4.15627482,
+              "to": 4.74325683
+            },
+            "Acquisition_Area": {
+              "from": " ",
+              "to": null
+            },
+            "Shape.STArea()": {
+              "from": 181047.09348,
+              "to": 206616.2674
+            },
+            "Shape.STLength()": {
+              "from": 2502.6478451341864,
+              "to": 2645.8053772881376
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "311400000015",
+          "label": "I-95 Conservation Lands",
+          "fields": {
+            "ACREAGE": {
+              "from": 26.86188731,
+              "to": 26.54562172
+            },
+            "Shape.STArea()": {
+              "from": 1170103.811253,
+              "to": 1156327.2822
+            },
+            "Shape.STLength()": {
+              "from": 7473.867579566056,
+              "to": 7397.156955643278
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "313701000010",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 2290.34270776,
+              "to": 2255.96064905
+            },
+            "Shape.STArea()": {
+              "from": 99767328.3498225,
+              "to": 98264015.14685
+            },
+            "Shape.STLength()": {
+              "from": 66855.22138187289,
+              "to": 66390.36824787453
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "313701470010",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 124.22603522,
+              "to": 139.20916502
+            },
+            "Shape.STArea()": {
+              "from": 5411286.094105,
+              "to": 6063951.2282
+            },
+            "Shape.STLength()": {
+              "from": 13801.060507128299,
+              "to": 14104.997357158536
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320500000011",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 48.30158612,
+              "to": 48.380999
+            },
+            "Shape.STArea()": {
+              "from": 2104017.0912195,
+              "to": 2134682.3043
+            },
+            "Shape.STLength()": {
+              "from": 6162.757737715273,
+              "to": 6106.206183762758
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320500000040",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 54.52378383,
+              "to": 51.4732541
+            },
+            "Shape.STArea()": {
+              "from": 2375056.023576,
+              "to": 2242660.4287
+            },
+            "Shape.STLength()": {
+              "from": 15963.048258398208,
+              "to": 15310.97126361239
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320500010010",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 1608780.99317976,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 36.93267742,
+              "to": 36.96973396
+            },
+            "Acquisition_Area": {
+              "from": " ",
+              "to": null
+            },
+            "Shape.STArea()": {
+              "from": 1608947.307265,
+              "to": 1610401.6115
+            },
+            "Shape.STLength()": {
+              "from": 8359.725177926359,
+              "to": 8403.775157307722
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320500010020",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 520760.22655802,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 11.95505761,
+              "to": 14.19047356
+            },
+            "Acquisition_Area": {
+              "from": " ",
+              "to": null
+            },
+            "Shape.STArea()": {
+              "from": 520758.8349675,
+              "to": 618137.0284
+            },
+            "Shape.STLength()": {
+              "from": 5289.3894224093,
+              "to": 5546.348427220304
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320500020010",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 12.55231459,
+              "to": 11.88392176
+            },
+            "Shape.STArea()": {
+              "from": 546778.823544,
+              "to": 517663.6319
+            },
+            "Shape.STLength()": {
+              "from": 4794.689792783404,
+              "to": 4684.99526414397
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320500020011",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 446695.3054499,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 10.25475418,
+              "to": 10.20133004
+            },
+            "Acquisition_Area": {
+              "from": " ",
+              "to": null
+            },
+            "Shape.STArea()": {
+              "from": 446695.30545,
+              "to": 444369.9365
+            },
+            "Shape.STLength()": {
+              "from": 2821.6397058856505,
+              "to": 2804.4262512209
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320500020020",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 6.15957841,
+              "to": 6.88944276
+            },
+            "Shape.STArea()": {
+              "from": 268311.2355375,
+              "to": 300104.12675
+            },
+            "Shape.STLength()": {
+              "from": 2976.3439446946295,
+              "to": 3070.2495054117157
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320500020030",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 12.8252336,
+              "to": 13.09460844
+            },
+            "Shape.STArea()": {
+              "from": 558667.175764,
+              "to": 570401.14365
+            },
+            "Shape.STLength()": {
+              "from": 4407.6900468354015,
+              "to": 4425.739642182031
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320500030010",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 1365292.65355734,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 31.34293193,
+              "to": 31.14439853
+            },
+            "Acquisition_Area": {
+              "from": " ",
+              "to": null
+            },
+            "Shape.STArea()": {
+              "from": 1365302.673838,
+              "to": 1356649.99985
+            },
+            "Shape.STLength()": {
+              "from": 8325.086374604907,
+              "to": 8538.251310135473
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320500030020",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 21.20962031,
+              "to": 19.53106876
+            },
+            "Shape.STArea()": {
+              "from": 923891.0604915,
+              "to": 850773.3551
+            },
+            "Shape.STLength()": {
+              "from": 6965.8671799423,
+              "to": 6649.729840104207
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320800010010",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 11.76163805,
+              "to": 11.97048543
+            },
+            "Shape.STArea()": {
+              "from": 512336.953267,
+              "to": 521434.3452
+            },
+            "Shape.STLength()": {
+              "from": 4193.288492286967,
+              "to": 4266.495073026879
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320800010030",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 11.90163515,
+              "to": 12.05178181
+            },
+            "Shape.STArea()": {
+              "from": 518435.227303,
+              "to": 524975.6157
+            },
+            "Shape.STLength()": {
+              "from": 4242.051568621793,
+              "to": 4294.850329127894
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320800010040",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 11.93820009,
+              "to": 12.13034309
+            },
+            "Shape.STArea()": {
+              "from": 520027.995816,
+              "to": 528397.74505
+            },
+            "Shape.STLength()": {
+              "from": 4247.090072879955,
+              "to": 4308.383625092466
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320800010050",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 5.83356234,
+              "to": 4.49237418
+            },
+            "Shape.STArea()": {
+              "from": 254109.9753275,
+              "to": 195687.81925
+            },
+            "Shape.STLength()": {
+              "from": 2106.159720394689,
+              "to": 1821.5138237175763
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320800010060",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 4.70382021,
+              "to": 3.97865105
+            },
+            "Shape.STArea()": {
+              "from": 204898.4081565,
+              "to": 173310.03995
+            },
+            "Shape.STLength()": {
+              "from": 1874.3199542385055,
+              "to": 1744.1001412106975
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320800010070",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 192352.03331144,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 4.41581273,
+              "to": 3.48606272
+            },
+            "Acquisition_Area": {
+              "from": " ",
+              "to": null
+            },
+            "Shape.STArea()": {
+              "from": 192463.0981915,
+              "to": 151852.89225
+            },
+            "Shape.STLength()": {
+              "from": 1822.404326581796,
+              "to": 1630.1237760985648
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320800020011",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 84.67845782,
+              "to": 78.30262372
+            },
+            "Shape.STArea()": {
+              "from": 3688593.6226335,
+              "to": 3410882.9302
+            },
+            "Shape.STLength()": {
+              "from": 18104.38925780832,
+              "to": 18002.326694860836
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "320900010030",
+          "label": "North Peninsula State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 0.00959943,
+              "to": 0.01033015
+            },
+            "Shape.STArea()": {
+              "from": 418.151372,
+              "to": 449.98135
+            },
+            "Shape.STLength()": {
+              "from": 116.22826286265862,
+              "to": 121.22290674912843
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "321700000050",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 758.20066835,
+              "to": 763.23692087
+            },
+            "Shape.STArea()": {
+              "from": 33027221.113139,
+              "to": 33246600.2731
+            },
+            "Shape.STLength()": {
+              "from": 51467.191527611445,
+              "to": 51942.089533859056
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "321700000051",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 1255.03523019,
+              "to": 1245.31648742
+            },
+            "Shape.STArea()": {
+              "from": 54671966.8955505,
+              "to": 54246596.116
+            },
+            "Shape.STLength()": {
+              "from": 122150.02123840156,
+              "to": 119979.47980965787
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "321700040040",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 44.57886019,
+              "to": 45.90501406
+            },
+            "Shape.STArea()": {
+              "from": 1941855.149987,
+              "to": 1999622.41265
+            },
+            "Shape.STLength()": {
+              "from": 6147.874877073078,
+              "to": 6196.023090420211
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901010010",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 225.269441,
+              "to": 224.79467699
+            },
+            "Shape.STArea()": {
+              "from": 9812736.849898,
+              "to": 9793148.6165
+            },
+            "Shape.STLength()": {
+              "from": 24951.132625761056,
+              "to": 25003.88841841316
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901210240",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 3612.071938,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.08292209,
+              "to": 0.07679308
+            },
+            "Shape.STArea()": {
+              "from": 3612.071938,
+              "to": 3345.1064
+            },
+            "Shape.STLength()": {
+              "from": 315.1250411713665,
+              "to": 317.6847799574774
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901210260",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 0.17225224,
+              "to": 0.16054206
+            },
+            "Shape.STArea()": {
+              "from": 7503.3076105,
+              "to": 6799.00345
+            },
+            "Shape.STLength()": {
+              "from": 364.29262279322205,
+              "to": 370.1605396254377
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901250240",
+          "label": "Small Lot Acquisition",
+          "fields": {
+            "ConservationArea": {
+              "from": 4217.43618801,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.09681901,
+              "to": 0.077196
+            },
+            "Shape.STArea()": {
+              "from": 4217.436188,
+              "to": 3362.6576
+            },
+            "Shape.STLength()": {
+              "from": 322.32868929904043,
+              "to": 319.25633526903295
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901260020",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 16396.93836152,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.37642341,
+              "to": 0.30657128
+            },
+            "Shape.STArea()": {
+              "from": 16396.9383615,
+              "to": 13354.24515
+            },
+            "Shape.STLength()": {
+              "from": 526.3644756070266,
+              "to": 467.36557715959776
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901290040",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 3576.6897895,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.08210983,
+              "to": 0.06863337
+            },
+            "Shape.STArea()": {
+              "from": 3576.6861075,
+              "to": 2989.6696
+            },
+            "Shape.STLength()": {
+              "from": 296.79573699669635,
+              "to": 289.2903482610144
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901440030",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 8014.8235005,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.18399577,
+              "to": 0.1708977
+            },
+            "Shape.STArea()": {
+              "from": 8014.8235005,
+              "to": 7444.3036
+            },
+            "Shape.STLength()": {
+              "from": 405.0478085631023,
+              "to": 398.7271876574567
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901440050",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 7024.49723551,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.16126091,
+              "to": 0.17091201
+            },
+            "URL": {
+              "from": "https://www.floridastateparks.org/parks-and-trails/bulow-creek-state-park",
+              "to": null
+            },
+            "Shape.STArea()": {
+              "from": 7024.4972355,
+              "to": 7444.9271
+            },
+            "Shape.STLength()": {
+              "from": 390.86917907164695,
+              "to": 398.61801798858176
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901440060",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 0.15811894,
+              "to": 0.17087772
+            },
+            "URL": {
+              "from": "https://www.floridastateparks.org/parks-and-trails/bulow-creek-state-park",
+              "to": null
+            },
+            "Shape.STArea()": {
+              "from": 6887.66097,
+              "to": 7443.4336
+            },
+            "Shape.STLength()": {
+              "from": 388.6967776716888,
+              "to": 398.5526422933764
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901500190",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 7222.94170598,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.16581659,
+              "to": 0.14615317
+            },
+            "Shape.STArea()": {
+              "from": 7222.941706,
+              "to": 6366.43225
+            },
+            "Shape.STLength()": {
+              "from": 369.50299353316154,
+              "to": 353.3292623766652
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901510020",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 12282.96376251,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.28197918,
+              "to": 0.15302869
+            },
+            "Shape.STArea()": {
+              "from": 12283.009684,
+              "to": 6624.0922
+            },
+            "Shape.STLength()": {
+              "from": 455.86684682415915,
+              "to": 364.4720643065788
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901710060",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 0.30106703,
+              "to": 0.309933
+            },
+            "Shape.STArea()": {
+              "from": 13114.4798305,
+              "to": 13500.6816
+            },
+            "Shape.STLength()": {
+              "from": 461.6326587443119,
+              "to": 470.00043377467154
+            }
+          },
+          "geometry_changed": true
+        }
+      ],
+      "rekeyed": []
+    }
+  }
+}
