@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-07",
+  "compared": {
+    "from": "2026-12-06",
+    "to": "2026-12-07"
+  },
+  "total": 6,
+  "layers": {
+    "parcel_ownership": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "key": "592500000120",
+          "label": "RODRIGUEZ RILEY W",
+          "fields": {
+            "PC": {
+              "from": "5800",
+              "to": "9900"
+            },
+            "PC_DESC": {
+              "from": "TIMBERLAND IDX 50-59",
+              "to": "NON AG"
+            }
+          },
+          "geometry_changed": false
+        },
+        {
+          "key": "822402000210",
+          "label": "LUKAS FAMILY PARTNERSHIP LLLP",
+          "fields": {
+            "PC": {
+              "from": "6900",
+              "to": "0000"
+            },
+            "PC_DESC": {
+              "from": "ORN/MISC AGRI",
+              "to": "VACANT RES"
+            }
+          },
+          "geometry_changed": false
+        },
+        {
+          "key": "822800000020",
+          "label": "LEFILS JAMES C SR TR",
+          "fields": {
+            "PC": {
+              "from": "6100",
+              "to": "0100"
+            },
+            "PC_DESC": {
+              "from": "GRAZING CLASS II",
+              "to": "SINGLE FAMILY"
+            }
+          },
+          "geometry_changed": false
+        },
+        {
+          "key": "831901030050",
+          "label": "LUKAS NURSERY & GARDEN SHOP",
+          "fields": {
+            "PC": {
+              "from": "6900",
+              "to": "9900"
+            },
+            "PC_DESC": {
+              "from": "ORN/MISC AGRI",
+              "to": "NON AG"
+            },
+            "LASTSALEDT": {
+              "from": 1781755200000,
+              "to": 1792641600000
+            },
+            "LASTSALEPRICE": {
+              "from": 300000,
+              "to": 100
+            }
+          },
+          "geometry_changed": false
+        },
+        {
+          "key": "920400000040",
+          "label": "ST JOHNS RIVER WATER MANAGEMENT",
+          "fields": {
+            "OWNER1": {
+              "from": "ST JOHNS RIVER WATER MANAGEMENT DIST",
+              "to": "ST JOHNS RIVER WATER MANAGEMENT"
+            },
+            "OWNER2": {
+              "from": null,
+              "to": "DISTRICT"
+            }
+          },
+          "geometry_changed": false
+        },
+        {
+          "key": "921900000010",
+          "label": "ST JOHNS RIVER WATER MANAGEMENT",
+          "fields": {
+            "OWNER1": {
+              "from": "ST JOHNS RIVER WATER MANAGEMENT DIST",
+              "to": "ST JOHNS RIVER WATER MANAGEMENT"
+            },
+            "OWNER2": {
+              "from": null,
+              "to": "DISTRICT"
+            }
+          },
+          "geometry_changed": false
+        }
+      ],
+      "rekeyed": []
+    }
+  }
+}
