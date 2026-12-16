@@ -1,0 +1,2022 @@
+{
+  "date": "2026-12-16",
+  "compared": {
+    "from": "2026-12-15",
+    "to": "2026-12-16"
+  },
+  "total": 64,
+  "layers": {
+    "vf_applicants": {
+      "added": [
+        {
+          "key": "{0355C0D6-A930-4A84-8134-52365B7CE33D}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{0355C0D6-A930-4A84-8134-52365B7CE33D}",
+              "SHAPE.STArea()": 1233.83827056,
+              "SHAPE.STLength()": 175.7099275686865
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{05A30F8C-0F9C-48E4-BBD2-78DAB78D5122}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797359852000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797359852000,
+              "GlobalID": "{05A30F8C-0F9C-48E4-BBD2-78DAB78D5122}",
+              "SHAPE.STArea()": 4881885.60887708,
+              "SHAPE.STLength()": 14776.323717813968
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0.03,
+            "by": [
+              {
+                "key": "{9C32BBA3-F7FD-46D0-B10F-87EC4A5CC2C9}",
+                "label": "Stokes"
+              },
+              {
+                "key": "{2454E2A9-3DB0-4DDB-84BD-B4759752BA13}",
+                "label": "Stokes"
+              }
+            ]
+          }
+        },
+        {
+          "key": "{13DEC1F0-37BC-41E0-AE34-E50860B0E4C1}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362121000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362121000,
+              "GlobalID": "{13DEC1F0-37BC-41E0-AE34-E50860B0E4C1}",
+              "SHAPE.STArea()": 28190.46177966,
+              "SHAPE.STLength()": 809.9348084435068
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{170BACB1-FAEE-495B-ABAA-9143D81D5312}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{170BACB1-FAEE-495B-ABAA-9143D81D5312}",
+              "SHAPE.STArea()": 1234.764257505,
+              "SHAPE.STLength()": 175.71151264263887
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{179EB233-BFB2-4316-9DDC-42D60B9E550E}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{179EB233-BFB2-4316-9DDC-42D60B9E550E}",
+              "SHAPE.STArea()": 1235.506308105,
+              "SHAPE.STLength()": 175.6894203783243
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{18ECDC07-1827-4C6D-85F6-D566922145AF}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362121000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362121000,
+              "GlobalID": "{18ECDC07-1827-4C6D-85F6-D566922145AF}",
+              "SHAPE.STArea()": 7035.624347775,
+              "SHAPE.STLength()": 342.2844766501485
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{2087C265-1FB9-4C9B-BCF7-84AF2D76D34D}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{2087C265-1FB9-4C9B-BCF7-84AF2D76D34D}",
+              "SHAPE.STArea()": 1228.35336478,
+              "SHAPE.STLength()": 175.71762213582392
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{20B3170B-A8EA-4132-AA8C-7D77DD2F640B}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{20B3170B-A8EA-4132-AA8C-7D77DD2F640B}",
+              "SHAPE.STArea()": 26959.573153965,
+              "SHAPE.STLength()": 792.1988456738816
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{372BDF56-9F9D-46AF-B7DD-284955A5D3DF}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362121000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362121000,
+              "GlobalID": "{372BDF56-9F9D-46AF-B7DD-284955A5D3DF}",
+              "SHAPE.STArea()": 29978.331663515,
+              "SHAPE.STLength()": 865.0273290562034
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{3B0B753A-84EF-472D-B6FF-49E1DBE8BC83}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{3B0B753A-84EF-472D-B6FF-49E1DBE8BC83}",
+              "SHAPE.STArea()": 58494.432780135,
+              "SHAPE.STLength()": 2800.6476666256763
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{3D23D8AA-D501-4530-9EE6-FB527E748E21}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{3D23D8AA-D501-4530-9EE6-FB527E748E21}",
+              "SHAPE.STArea()": 1226.731261115,
+              "SHAPE.STLength()": 175.70051503710303
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{3DFB1541-54ED-41E6-BA79-AAF26A709EAC}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{3DFB1541-54ED-41E6-BA79-AAF26A709EAC}",
+              "SHAPE.STArea()": 1847.15887373,
+              "SHAPE.STLength()": 210.57813003468397
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{41980EE3-97E8-45FC-AD9B-440F59368FE4}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{41980EE3-97E8-45FC-AD9B-440F59368FE4}",
+              "SHAPE.STArea()": 611.830803285,
+              "SHAPE.STLength()": 105.17902185895177
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{41AFFC70-A303-4109-8F8A-78DD175170E7}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{41AFFC70-A303-4109-8F8A-78DD175170E7}",
+              "SHAPE.STArea()": 1236.68901484,
+              "SHAPE.STLength()": 175.6677246096706
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{476033C1-FDF8-4EAF-B6AF-D084FBF11CE5}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797359852000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797359852000,
+              "GlobalID": "{476033C1-FDF8-4EAF-B6AF-D084FBF11CE5}",
+              "SHAPE.STArea()": 54220.97039703,
+              "SHAPE.STLength()": 1129.9768422166603
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{4FD05C2E-AAC8-48F1-9FB7-5F49AF273DEE}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362121000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362121000,
+              "GlobalID": "{4FD05C2E-AAC8-48F1-9FB7-5F49AF273DEE}",
+              "SHAPE.STArea()": 849.792466935,
+              "SHAPE.STLength()": 132.38120687339747
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{531A20A4-46EE-41C5-84F5-BBDC06EAF4A6}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797359852000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797359852000,
+              "GlobalID": "{531A20A4-46EE-41C5-84F5-BBDC06EAF4A6}",
+              "SHAPE.STArea()": 21855.34844247,
+              "SHAPE.STLength()": 967.2336973362995
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{56521092-02DD-4430-B11B-1E0C4CEE15BA}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797359852000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797359852000,
+              "GlobalID": "{56521092-02DD-4430-B11B-1E0C4CEE15BA}",
+              "SHAPE.STArea()": 107241.718644685,
+              "SHAPE.STLength()": 1600.236486002962
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{5F445DA1-E68C-4990-970B-905EF80BB11A}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362121000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362121000,
+              "GlobalID": "{5F445DA1-E68C-4990-970B-905EF80BB11A}",
+              "SHAPE.STArea()": 9743.268284125,
+              "SHAPE.STLength()": 397.75291766226616
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{5FEAD085-558D-4A8E-86CE-08A9DF923759}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{5FEAD085-558D-4A8E-86CE-08A9DF923759}",
+              "SHAPE.STArea()": 16033.04213527,
+              "SHAPE.STLength()": 700.519157865947
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{61A01FE5-C897-492C-8577-0474B5E87294}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{61A01FE5-C897-492C-8577-0474B5E87294}",
+              "SHAPE.STArea()": 3080.374515105,
+              "SHAPE.STLength()": 228.09206891818107
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{63D47141-221E-455B-B296-9636ABAE7B8E}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362121000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362121000,
+              "GlobalID": "{63D47141-221E-455B-B296-9636ABAE7B8E}",
+              "SHAPE.STArea()": 39360.45257548,
+              "SHAPE.STLength()": 1150.9762471793565
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{666A6449-828F-4C77-8837-EF864B0BA402}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{666A6449-828F-4C77-8837-EF864B0BA402}",
+              "SHAPE.STArea()": 3085.48119342,
+              "SHAPE.STLength()": 228.23913711356167
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{6C64798C-E273-48F3-8E79-58E09E84C422}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{6C64798C-E273-48F3-8E79-58E09E84C422}",
+              "SHAPE.STArea()": 4881885.60887708,
+              "SHAPE.STLength()": 14776.323717813968
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0.03,
+            "by": [
+              {
+                "key": "{9C32BBA3-F7FD-46D0-B10F-87EC4A5CC2C9}",
+                "label": "Stokes"
+              },
+              {
+                "key": "{2454E2A9-3DB0-4DDB-84BD-B4759752BA13}",
+                "label": "Stokes"
+              }
+            ]
+          }
+        },
+        {
+          "key": "{6F283B06-0E8A-4752-B48D-1A152D8A0C92}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{6F283B06-0E8A-4752-B48D-1A152D8A0C92}",
+              "SHAPE.STArea()": 4323.094750455,
+              "SHAPE.STLength()": 263.5223760162494
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{72BA4916-E68D-4C6F-A134-6B1C54C7C718}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{72BA4916-E68D-4C6F-A134-6B1C54C7C718}",
+              "SHAPE.STArea()": 4560.85262172,
+              "SHAPE.STLength()": 275.02206488298634
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{79CAD751-21C0-4A34-B8D7-EF239F161F7A}",
+          "label": "Wilmette Ave",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": "2026-3-1432",
+              "ProjectName": "Wilmette Ave",
+              "OwnerName": "Diane Merrell White",
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362521000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362936000,
+              "GlobalID": "{79CAD751-21C0-4A34-B8D7-EF239F161F7A}",
+              "SHAPE.STArea()": 1065.436491605,
+              "SHAPE.STLength()": 182.27837685002783
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{7D0A458D-11D6-4CDC-ACBC-837F693921FB}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{7D0A458D-11D6-4CDC-ACBC-837F693921FB}",
+              "SHAPE.STArea()": 119434.41186081,
+              "SHAPE.STLength()": 1556.8491508112475
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{80158410-B779-4838-8497-DEF4BE3F01CD}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797359852000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797359852000,
+              "GlobalID": "{80158410-B779-4838-8497-DEF4BE3F01CD}",
+              "SHAPE.STArea()": 31346.599739195,
+              "SHAPE.STLength()": 1038.7037363007262
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{80AEE190-F120-46BE-AE37-F0E918861C91}",
+          "label": "Wilmette Ave",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": "2026-3-1432",
+              "ProjectName": "Wilmette Ave",
+              "OwnerName": "Diane Merrell White",
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362521000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362932000,
+              "GlobalID": "{80AEE190-F120-46BE-AE37-F0E918861C91}",
+              "SHAPE.STArea()": 22751.989816465,
+              "SHAPE.STLength()": 683.072626027816
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{8D1FDE9D-F555-4ED2-8C48-FC6899B1A423}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{8D1FDE9D-F555-4ED2-8C48-FC6899B1A423}",
+              "SHAPE.STArea()": 16752.532780445,
+              "SHAPE.STLength()": 726.9792924742394
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{8DA81EF3-C7F4-49B3-8735-04D97E878D0F}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{8DA81EF3-C7F4-49B3-8735-04D97E878D0F}",
+              "SHAPE.STArea()": 158953.44925418,
+              "SHAPE.STLength()": 4487.508625672828
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{97D8F9EA-D643-4D6D-8914-86022F63406F}",
+          "label": "Wilmette Ave",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": "2026-3-1432",
+              "ProjectName": "Wilmette Ave",
+              "OwnerName": "Diane Merrell White",
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362521000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362928000,
+              "GlobalID": "{97D8F9EA-D643-4D6D-8914-86022F63406F}",
+              "SHAPE.STArea()": 21621.573010255,
+              "SHAPE.STLength()": 661.3081475129045
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{9D48204A-E25D-4A7C-9601-71EAECAF990C}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362121000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362121000,
+              "GlobalID": "{9D48204A-E25D-4A7C-9601-71EAECAF990C}",
+              "SHAPE.STArea()": 12373.598083325,
+              "SHAPE.STLength()": 451.7447588018178
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{A872ABF3-CBD5-4E0C-90FE-E6D42A04E563}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{A872ABF3-CBD5-4E0C-90FE-E6D42A04E563}",
+              "SHAPE.STArea()": 1497.837376175,
+              "SHAPE.STLength()": 156.92667781027671
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{A8861B55-1896-4530-A77F-19D1230CD8C8}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362121000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362121000,
+              "GlobalID": "{A8861B55-1896-4530-A77F-19D1230CD8C8}",
+              "SHAPE.STArea()": 4356.704951595,
+              "SHAPE.STLength()": 310.22474309164915
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{AAF330D7-5BF1-41FC-B487-9CDFD98C5309}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{AAF330D7-5BF1-41FC-B487-9CDFD98C5309}",
+              "SHAPE.STArea()": 3701.727652365,
+              "SHAPE.STLength()": 245.84201218274882
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{AB8D9405-69E1-4209-B771-87D2901233B8}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{AB8D9405-69E1-4209-B771-87D2901233B8}",
+              "SHAPE.STArea()": 14089.13178327,
+              "SHAPE.STLength()": 826.6677039380329
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{AEB6C543-7432-4FC3-BD70-EB3E4FAEC18C}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{AEB6C543-7432-4FC3-BD70-EB3E4FAEC18C}",
+              "SHAPE.STArea()": 11079.83587262,
+              "SHAPE.STLength()": 456.97879014698714
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{B224967C-10FA-4A8C-ACCA-6226DFC4D5D7}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362121000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362121000,
+              "GlobalID": "{B224967C-10FA-4A8C-ACCA-6226DFC4D5D7}",
+              "SHAPE.STArea()": 34363.65029953,
+              "SHAPE.STLength()": 919.3054385718231
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{B37F9588-A139-4DDE-A416-B51E8005C143}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362121000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362121000,
+              "GlobalID": "{B37F9588-A139-4DDE-A416-B51E8005C143}",
+              "SHAPE.STArea()": 24497.99977425,
+              "SHAPE.STLength()": 764.5263728838124
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{B5202A75-8DAB-4337-A627-AC49334C479D}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{B5202A75-8DAB-4337-A627-AC49334C479D}",
+              "SHAPE.STArea()": 17483.828559205,
+              "SHAPE.STLength()": 755.0668921204904
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{B8BAB016-42D8-49C0-8E06-B9112BE990CF}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{B8BAB016-42D8-49C0-8E06-B9112BE990CF}",
+              "SHAPE.STArea()": 2468.442525425,
+              "SHAPE.STLength()": 210.6582469552257
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{BD1443E9-967D-4EBD-B0EB-DCBB8576DF8E}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{BD1443E9-967D-4EBD-B0EB-DCBB8576DF8E}",
+              "SHAPE.STArea()": 612.0864545,
+              "SHAPE.STLength()": 105.20288275418072
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{BE612C28-13D9-4A4A-9A8A-30A2BC73959C}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{BE612C28-13D9-4A4A-9A8A-30A2BC73959C}",
+              "SHAPE.STArea()": 1547.00184658,
+              "SHAPE.STLength()": 211.4082973890169
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{C1EF062D-810C-43B7-A21C-446EABD01BE6}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{C1EF062D-810C-43B7-A21C-446EABD01BE6}",
+              "SHAPE.STArea()": 3660.5996849,
+              "SHAPE.STLength()": 244.44797690135647
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{C584788A-EEC8-4D5E-8722-9A3949DFDCBE}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362121000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362121000,
+              "GlobalID": "{C584788A-EEC8-4D5E-8722-9A3949DFDCBE}",
+              "SHAPE.STArea()": 31086.97227359,
+              "SHAPE.STLength()": 834.9277903822865
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{C6BA2F38-A0CB-4621-A4DF-0D483D1E3CDA}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362121000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362121000,
+              "GlobalID": "{C6BA2F38-A0CB-4621-A4DF-0D483D1E3CDA}",
+              "SHAPE.STArea()": 1768.00582181,
+              "SHAPE.STLength()": 168.58465273036347
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{C8C20E7C-6306-463C-A8D2-E4C422EB2A54}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362121000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362121000,
+              "GlobalID": "{C8C20E7C-6306-463C-A8D2-E4C422EB2A54}",
+              "SHAPE.STArea()": 1753.770468,
+              "SHAPE.STLength()": 170.93884621094637
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{CA39309C-56BD-4533-9C7B-88E2E69D19DE}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{CA39309C-56BD-4533-9C7B-88E2E69D19DE}",
+              "SHAPE.STArea()": 4925.23536116,
+              "SHAPE.STLength()": 280.71372897845987
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{CB7BDD43-F082-4AFA-B370-56A7F06FF4BB}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362121000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362121000,
+              "GlobalID": "{CB7BDD43-F082-4AFA-B370-56A7F06FF4BB}",
+              "SHAPE.STArea()": 1767.3242827,
+              "SHAPE.STLength()": 258.63419494954917
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{D7E7CC99-00B8-4B29-A263-547385369007}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362121000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362121000,
+              "GlobalID": "{D7E7CC99-00B8-4B29-A263-547385369007}",
+              "SHAPE.STArea()": 877.67952055,
+              "SHAPE.STLength()": 128.9959093903257
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{D8773357-97BD-4A4B-BA49-D71B74EE0709}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{D8773357-97BD-4A4B-BA49-D71B74EE0709}",
+              "SHAPE.STArea()": 2474.493567725,
+              "SHAPE.STLength()": 210.88894298243676
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{DA256C6F-9A2E-4BA3-8AEE-9031694D08EC}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{DA256C6F-9A2E-4BA3-8AEE-9031694D08EC}",
+              "SHAPE.STArea()": 16221.517656575,
+              "SHAPE.STLength()": 546.0658142370492
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{DD5DBC3B-3523-416D-8B03-9087C05D184C}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362121000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362121000,
+              "GlobalID": "{DD5DBC3B-3523-416D-8B03-9087C05D184C}",
+              "SHAPE.STArea()": 32220.040032065,
+              "SHAPE.STLength()": 970.784356532001
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{E352E4B4-2ABB-4B03-88C6-0469305EAF2D}",
+          "label": "Wilmette Ave",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": "2026-3-1432",
+              "ProjectName": "Wilmette Ave",
+              "OwnerName": "Diane Merrell White",
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362521000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362920000,
+              "GlobalID": "{E352E4B4-2ABB-4B03-88C6-0469305EAF2D}",
+              "SHAPE.STArea()": 45439.02019206,
+              "SHAPE.STLength()": 879.3067501371721
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{E8735062-09BA-4746-B2C3-23E9612104A8}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797362121000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797362121000,
+              "GlobalID": "{E8735062-09BA-4746-B2C3-23E9612104A8}",
+              "SHAPE.STArea()": 4383.12440753,
+              "SHAPE.STLength()": 287.88223207523953
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{F0F9023B-1D5B-4005-950F-1A87023CC642}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{F0F9023B-1D5B-4005-950F-1A87023CC642}",
+              "SHAPE.STArea()": 613.3735845,
+              "SHAPE.STLength()": 105.24447353931677
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{F294B9D6-4F22-45D5-AA3D-4E7619A7A241}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{F294B9D6-4F22-45D5-AA3D-4E7619A7A241}",
+              "SHAPE.STArea()": 22456.50554628,
+              "SHAPE.STLength()": 687.6793082079124
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{F6DD17F3-DD47-497B-9318-BDA93F170AC7}",
+          "label": "",
+          "acres": null,
+          "properties": [
+            {
+              "Tracking_No": null,
+              "ProjectName": null,
+              "OwnerName": null,
+              "PropertyLocation": null,
+              "Applicant": null,
+              "Acres": null,
+              "Type": null,
+              "ESL_Forest_Farm": null,
+              "Applicant_Nominee": null,
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1797360186000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797360186000,
+              "GlobalID": "{F6DD17F3-DD47-497B-9318-BDA93F170AC7}",
+              "SHAPE.STArea()": 617.849475135,
+              "SHAPE.STLength()": 105.42269971336205
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        }
+      ],
+      "removed": [],
+      "changed": [],
+      "rekeyed": []
+    },
+    "parcel_ownership": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "key": "831801030010",
+          "label": "ST JOHNS RIVER WATER MANAGEMENT",
+          "fields": {
+            "OWNER1": {
+              "from": "ST JOHNS RIVER WATER MANAGEMENT DIST",
+              "to": "ST JOHNS RIVER WATER MANAGEMENT"
+            },
+            "OWNER2": {
+              "from": null,
+              "to": "DISTRICT"
+            }
+          },
+          "geometry_changed": false
+        },
+        {
+          "key": "920300000010",
+          "label": "ST JOHNS RIVER WATER MANAGEMENT",
+          "fields": {
+            "OWNER1": {
+              "from": "ST JOHNS RIVER WATER MANAGEMENT DIST",
+              "to": "ST JOHNS RIVER WATER MANAGEMENT"
+            },
+            "OWNER2": {
+              "from": null,
+              "to": "DISTRICT"
+            }
+          },
+          "geometry_changed": false
+        },
+        {
+          "key": "920300000030",
+          "label": "ST JOHNS RIVER WATER MANAGEMENT",
+          "fields": {
+            "OWNER1": {
+              "from": "ST JOHNS RIVER WATER MANAGEMENT DIST",
+              "to": "ST JOHNS RIVER WATER MANAGEMENT"
+            },
+            "OWNER2": {
+              "from": null,
+              "to": "DISTRICT"
+            }
+          },
+          "geometry_changed": false
+        },
+        {
+          "key": "920400000010",
+          "label": "ST JOHNS RIVER WATER MANAGEMENT",
+          "fields": {
+            "OWNER1": {
+              "from": "ST JOHNS RIVER WATER MANAGEMENT DIST",
+              "to": "ST JOHNS RIVER WATER MANAGEMENT"
+            },
+            "OWNER2": {
+              "from": null,
+              "to": "DISTRICT"
+            }
+          },
+          "geometry_changed": false
+        }
+      ],
+      "rekeyed": []
+    }
+  }
+}
