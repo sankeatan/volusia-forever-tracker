@@ -4,7 +4,7 @@
     "from": "2026-12-15",
     "to": "2026-12-16"
   },
-  "total": 64,
+  "total": 99,
   "layers": {
     "vf_applicants": {
       "added": [
@@ -1949,6 +1949,790 @@
       ],
       "removed": [],
       "changed": [],
+      "rekeyed": []
+    },
+    "conservation_lands": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "key": "323901740130",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 15028.26793801,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.34500294,
+              "to": 0.33782593
+            },
+            "Shape.STArea()": {
+              "from": 15030.199673,
+              "to": 14538.16465
+            },
+            "Shape.STLength()": {
+              "from": 482.5253750060186,
+              "to": 475.4297683931923
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901740230",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 0.34453537,
+              "to": 0.30990299
+            },
+            "Shape.STArea()": {
+              "from": 15007.960613,
+              "to": 13499.3744
+            },
+            "Shape.STLength()": {
+              "from": 496.43706732563237,
+              "to": 469.9949306100862
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901750240",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 5189.327201,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.11913104,
+              "to": 0.1552197
+            },
+            "Shape.STArea()": {
+              "from": 5189.327201,
+              "to": 6761.37
+            },
+            "Shape.STLength()": {
+              "from": 316.67927707068714,
+              "to": 370.44276278082583
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901750250",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 6521.25441749,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.149708,
+              "to": 0.15525461
+            },
+            "Shape.STArea()": {
+              "from": 6521.2544175,
+              "to": 6762.8906
+            },
+            "Shape.STLength()": {
+              "from": 358.80344408934985,
+              "to": 370.53687158394604
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901750260",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 6920.57358999,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.15887514,
+              "to": 0.15533985
+            },
+            "Shape.STArea()": {
+              "from": 6920.57359,
+              "to": 6766.604
+            },
+            "Shape.STLength()": {
+              "from": 374.3684762379629,
+              "to": 370.6693666431663
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901920080",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 10054.73023702,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.23082577,
+              "to": 0.17233411
+            },
+            "Shape.STArea()": {
+              "from": 10054.730237,
+              "to": 7437.4851
+            },
+            "Shape.STLength()": {
+              "from": 420.9592811828843,
+              "to": 387.43754626057506
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901950060",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 7395.89081351,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.16978697,
+              "to": 0.18967627
+            },
+            "Shape.STArea()": {
+              "from": 7395.8908135,
+              "to": 8256.46115
+            },
+            "Shape.STLength()": {
+              "from": 388.24528368511415,
+              "to": 387.09230365087836
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901960100",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 6318.931987,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.1450633,
+              "to": 0.1478766
+            },
+            "Shape.STArea()": {
+              "from": 6318.931987,
+              "to": 6441.50465
+            },
+            "Shape.STLength()": {
+              "from": 355.19691482724534,
+              "to": 358.7155845012424
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901970320",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 3240.240516,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.07438598,
+              "to": 0.07081571
+            },
+            "Shape.STArea()": {
+              "from": 3240.240516,
+              "to": 3084.7324
+            },
+            "Shape.STLength()": {
+              "from": 285.0055564437823,
+              "to": 297.36292966775915
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323901980160",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 6018.583358,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.13816821,
+              "to": 0.14223056
+            },
+            "Shape.STArea()": {
+              "from": 6018.583358,
+              "to": 6195.56335
+            },
+            "Shape.STLength()": {
+              "from": 347.98495696491767,
+              "to": 348.7532364969138
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323902010070",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 0.13906192,
+              "to": 0.13743143
+            },
+            "Shape.STArea()": {
+              "from": 6057.512896,
+              "to": 5986.513
+            },
+            "Shape.STLength()": {
+              "from": 330.1649919007026,
+              "to": 339.5634796403295
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323902010540",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 3906.70587601,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.08968598,
+              "to": 0.07731192
+            },
+            "Shape.STArea()": {
+              "from": 3906.705876,
+              "to": 3367.70745
+            },
+            "Shape.STLength()": {
+              "from": 322.1029760362036,
+              "to": 319.51232071076765
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323902020170",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 0.56995287,
+              "to": 0.61853784
+            },
+            "Shape.STArea()": {
+              "from": 24827.146831,
+              "to": 26943.5081
+            },
+            "Shape.STLength()": {
+              "from": 642.0674272300322,
+              "to": 669.1791516308876
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323902030090",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 6279.24975251,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.14415232,
+              "to": 0.30948673
+            },
+            "Shape.STArea()": {
+              "from": 6279.2497525,
+              "to": 13472.9831
+            },
+            "Shape.STLength()": {
+              "from": 361.3614278096403,
+              "to": 467.0071502799224
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323902040150",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 0.09755416,
+              "to": 0.18532746
+            },
+            "Shape.STArea()": {
+              "from": 4249.4594265,
+              "to": 8088.34275
+            },
+            "Shape.STLength()": {
+              "from": 328.62574478890275,
+              "to": 390.2094248171973
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323902580140",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 0.33466628,
+              "to": 0.35290161
+            },
+            "Shape.STArea()": {
+              "from": 14578.0631265,
+              "to": 15331.93035
+            },
+            "Shape.STLength()": {
+              "from": 486.86357715519,
+              "to": 505.5137410822693
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323902670090",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 35593.93963348,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.81712769,
+              "to": 0.63501728
+            },
+            "Shape.STArea()": {
+              "from": 35593.9396335,
+              "to": 27739.93385
+            },
+            "Shape.STLength()": {
+              "from": 779.7148700050705,
+              "to": 702.0326138649846
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323902670230",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 15797.7626895,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.36266818,
+              "to": 0.37043721
+            },
+            "Shape.STArea()": {
+              "from": 15797.7626895,
+              "to": 16143.1742
+            },
+            "Shape.STLength()": {
+              "from": 522.7769695314063,
+              "to": 523.7275672170763
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323902990020",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 6870.0388285,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.15771502,
+              "to": 0.15511143
+            },
+            "Shape.STArea()": {
+              "from": 6870.0388285,
+              "to": 6756.6537
+            },
+            "Shape.STLength()": {
+              "from": 373.1240927720042,
+              "to": 369.9312303521004
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323903050080",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 9194.61349949,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.21108013,
+              "to": 0.17015763
+            },
+            "Shape.STArea()": {
+              "from": 9194.6134995,
+              "to": 7447.7903
+            },
+            "Shape.STLength()": {
+              "from": 407.2345229461894,
+              "to": 352.70776773916714
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323903080280",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 12555.0199865,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.28822475,
+              "to": 0.2997539
+            },
+            "Shape.STArea()": {
+              "from": 12555.0199865,
+              "to": 13035.607
+            },
+            "Shape.STLength()": {
+              "from": 451.58060799505915,
+              "to": 460.0084508374167
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323903090020",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 6753.68468899,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.15504389,
+              "to": 0.1804203
+            },
+            "Shape.STArea()": {
+              "from": 6753.684689,
+              "to": 7726.4576
+            },
+            "Shape.STLength()": {
+              "from": 342.29449017674534,
+              "to": 364.7946726950279
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323903140130",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 13853.9148785,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.3180434,
+              "to": 0.30356098
+            },
+            "Shape.STArea()": {
+              "from": 13853.9148785,
+              "to": 13046.56765
+            },
+            "Shape.STLength()": {
+              "from": 472.1546758153122,
+              "to": 452.89740085695206
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323903140150",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 14646.64445549,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.33624203,
+              "to": 0.30655858
+            },
+            "Shape.STArea()": {
+              "from": 14646.6444555,
+              "to": 13353.6917
+            },
+            "Shape.STLength()": {
+              "from": 491.8922436277577,
+              "to": 467.4922846739646
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323903210190",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 13345.269642,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.30636646,
+              "to": 0.30623125
+            },
+            "Shape.STArea()": {
+              "from": 13345.269642,
+              "to": 13339.43325
+            },
+            "Shape.STLength()": {
+              "from": 467.66880719405435,
+              "to": 467.2059825822748
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "323903220140",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 6320.18671902,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.1450921,
+              "to": 0.16760975
+            },
+            "Shape.STArea()": {
+              "from": 6320.186719,
+              "to": 7301.08075
+            },
+            "Shape.STLength()": {
+              "from": 356.7171559761262,
+              "to": 376.48807235398584
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "324001010040",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 181.00706651,
+              "to": 178.69167124
+            },
+            "Shape.STArea()": {
+              "from": 7884667.8170155,
+              "to": 7783809.19935
+            },
+            "Shape.STLength()": {
+              "from": 18072.97086412947,
+              "to": 17946.066788032294
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "324002010010",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 39.12322225,
+              "to": 38.76846719
+            },
+            "Shape.STArea()": {
+              "from": 1704207.5611355,
+              "to": 1688754.4306
+            },
+            "Shape.STLength()": {
+              "from": 5974.323682835489,
+              "to": 6028.57966278778
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "324002010040",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 378001.78018142,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 8.67776153,
+              "to": 9.0700991
+            },
+            "Shape.STArea()": {
+              "from": 377852.5803675,
+              "to": 395093.5166
+            },
+            "Shape.STLength()": {
+              "from": 2422.9540284153877,
+              "to": 2480.254387338189
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "324002020010",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 173058.62081604,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 3.97289516,
+              "to": 4.26321109
+            },
+            "Shape.STArea()": {
+              "from": 173058.620816,
+              "to": 185705.47505
+            },
+            "Shape.STLength()": {
+              "from": 1755.018336823675,
+              "to": 1809.4658133830349
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "324002020020",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 190076.611225,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 4.36357602,
+              "to": 4.36719171
+            },
+            "Shape.STArea()": {
+              "from": 190076.611225,
+              "to": 190234.87085
+            },
+            "Shape.STLength()": {
+              "from": 1976.9817399990552,
+              "to": 1983.3311168163889
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "324002020030",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 19.53973986,
+              "to": 19.95898721
+            },
+            "Shape.STArea()": {
+              "from": 851151.0682935,
+              "to": 869413.48265
+            },
+            "Shape.STLength()": {
+              "from": 5699.233466698926,
+              "to": 5768.5311112284435
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "324002020080",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 232716.97197652,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 5.34246793,
+              "to": 5.32934166
+            },
+            "Shape.STArea()": {
+              "from": 232730.0510395,
+              "to": 232146.1225
+            },
+            "Shape.STLength()": {
+              "from": 2418.4024079544797,
+              "to": 2401.346381125874
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "324002030030",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 21.8366119,
+              "to": 21.96332763
+            },
+            "Shape.STArea()": {
+              "from": 951202.8143965,
+              "to": 956722.55165
+            },
+            "Shape.STLength()": {
+              "from": 4556.011538114557,
+              "to": 4528.483489196678
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "324002040040",
+          "label": "Bulow Creek State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 10.21495931,
+              "to": 10.30487016
+            },
+            "Shape.STArea()": {
+              "from": 444963.6277525,
+              "to": 448880.14415
+            },
+            "Shape.STLength()": {
+              "from": 3015.125941297353,
+              "to": 3057.6682421337823
+            }
+          },
+          "geometry_changed": true
+        }
+      ],
       "rekeyed": []
     },
     "parcel_ownership": {

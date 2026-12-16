@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "fetched_at": "2026-12-16T05:04:21.367Z",
+  "fetched_at": "2026-12-16T20:20:11.014Z",
   "layers": {
     "vf_acquisitions": {
       "title": "Volusia Forever Acquisitions",
@@ -28,7 +28,7 @@
       "source_url": "https://maps5.vcgov.org/arcgis/rest/services/Open_Data/Open_Data_2/MapServer/2",
       "key": "PID",
       "count": 3841,
-      "sha256": "a7de5478d191030fbefa0984114201faee0de99e58b91f252565079e5a883925"
+      "sha256": "3c5c78be1ce70b3be914e54b9ea3a5dcb242aeb3416d2c4505de262bc1ea7538"
     },
     "parcel_ownership": {
       "title": "Parcel ownership (tracked parcels)",
