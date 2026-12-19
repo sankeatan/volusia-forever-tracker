@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-19",
+  "fetched_at": "2026-12-19T15:56:24.443Z",
+  "layers": {
+    "vf_acquisitions": {
+      "title": "Volusia Forever Acquisitions",
+      "source_url": "https://maps5.vcgov.org/arcgis/rest/services/Resource_Stewardship/VolusiaForever/MapServer/2",
+      "key": "GlobalID",
+      "count": 92,
+      "sha256": "8930405ce0b5a9809953b6292886b7fd5aede1b7e7024d82d4c192d4d0797196"
+    },
+    "vf_applicants": {
+      "title": "Volusia Forever Applicants",
+      "source_url": "https://maps5.vcgov.org/arcgis/rest/services/Resource_Stewardship/VolusiaForever/MapServer/3",
+      "key": "GlobalID",
+      "count": 559,
+      "sha256": "3de4a00220dd9442395ce40faa1c1515e9ce645e0e2464194d5235b39beaeecc"
+    },
+    "vf_priority_projects": {
+      "title": "Volusia Forever Priority Projects",
+      "source_url": "https://maps5.vcgov.org/arcgis/rest/services/Resource_Stewardship/VolusiaForever/MapServer/4",
+      "key": "GlobalID",
+      "count": 43,
+      "sha256": "05d95a10c3e4948498176b481a0873575cbe4eb2de56f116522719c80291c251"
+    },
+    "conservation_lands": {
+      "title": "Conservation Lands (parcels)",
+      "source_url": "https://maps5.vcgov.org/arcgis/rest/services/Open_Data/Open_Data_2/MapServer/2",
+      "key": "PID",
+      "count": 3843,
+      "sha256": "253c3dfe2b7d86261209550a471dc7aa763e16e40a7f06b72fcfb78a75547883"
+    },
+    "parcel_ownership": {
+      "title": "Parcel ownership (tracked parcels)",
+      "source_url": "https://maps5.vcgov.org/arcgis/rest/services/Open_Data/Open_Data_3/MapServer/34",
+      "key": "PID",
+      "count": 4126,
+      "sha256": "7f8fc357d5c4ff9fafcee41afd0279803e0b2ffa20f41efca3608ed318a81eab"
+    }
+  }
+}

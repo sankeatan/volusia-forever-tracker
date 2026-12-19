@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-19",
+  "compared": {
+    "from": "2026-12-18",
+    "to": "2026-12-19"
+  },
+  "total": 8,
+  "layers": {
+    "vf_priority_projects": {
+      "added": [
+        {
+          "key": "{1BDB1C34-44AF-4B4F-B207-45A99299A622}",
+          "label": "Pell Road",
+          "acres": 110.1,
+          "properties": [
+            {
+              "Acreage": 110.06134639,
+              "Project_Name": "Pell Road",
+              "List": "A",
+              "created_user": "NDUNNAM",
+              "created_date": 1797628531000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797629016000,
+              "AcquisitionType": "Fee Simple",
+              "GlobalID": "{1BDB1C34-44AF-4B4F-B207-45A99299A622}",
+              "GIS_Acres": 110.1,
+              "Shape.STArea()": 583427.522707675,
+              "Shape.STLength()": 4639.305793971655
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{35E92B60-E177-4414-AD04-8C3F1F80FE83}",
+          "label": "Colony Road",
+          "acres": 20.2,
+          "properties": [
+            {
+              "Acreage": 20.19202161,
+              "Project_Name": "Colony Road",
+              "List": "A",
+              "created_user": "NDUNNAM",
+              "created_date": 1797628531000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797629016000,
+              "AcquisitionType": "Fee Simple",
+              "GlobalID": "{35E92B60-E177-4414-AD04-8C3F1F80FE83}",
+              "GIS_Acres": 20.2,
+              "Shape.STArea()": 107108.237521245,
+              "Shape.STLength()": 1387.533319318442
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{6E9224A4-B4F0-4349-B118-770CB3C22F1E}",
+          "label": "Goodwin Street",
+          "acres": 2.1,
+          "properties": [
+            {
+              "Acreage": 2.0640527,
+              "Project_Name": "Goodwin Street",
+              "List": "B",
+              "created_user": "NDUNNAM",
+              "created_date": 1797628531000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797629016000,
+              "AcquisitionType": "Fee Simple",
+              "GlobalID": "{6E9224A4-B4F0-4349-B118-770CB3C22F1E}",
+              "GIS_Acres": 2.1,
+              "Shape.STArea()": 10955.52741408,
+              "Shape.STLength()": 446.0092701255052
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{8EB7CD78-225C-4C53-AAF3-13EFFB2C6A3B}",
+          "label": "Colony Road",
+          "acres": 121.2,
+          "properties": [
+            {
+              "Acreage": 121.19783063,
+              "Project_Name": "Colony Road",
+              "List": "A",
+              "created_user": "NDUNNAM",
+              "created_date": 1797628531000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797629016000,
+              "AcquisitionType": "Fee Simple",
+              "GlobalID": "{8EB7CD78-225C-4C53-AAF3-13EFFB2C6A3B}",
+              "GIS_Acres": 121.2,
+              "Shape.STArea()": 642867.553830855,
+              "Shape.STLength()": 3972.200860397552
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{9A1956A0-2C77-4B2D-B4FE-6B4EFC66B415}",
+          "label": "Pell Road",
+          "acres": 9.9,
+          "properties": [
+            {
+              "Acreage": 9.89266428,
+              "Project_Name": "Pell Road",
+              "List": "A",
+              "created_user": "NDUNNAM",
+              "created_date": 1797628531000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797629016000,
+              "AcquisitionType": "Fee Simple",
+              "GlobalID": "{9A1956A0-2C77-4B2D-B4FE-6B4EFC66B415}",
+              "GIS_Acres": 9.9,
+              "Shape.STArea()": 52445.824978055,
+              "Shape.STLength()": 916.1439001988387
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{B8EA4235-4732-4F2F-A1CC-68C233058DA0}",
+          "label": "Pell Road",
+          "acres": 19.4,
+          "properties": [
+            {
+              "Acreage": 19.3556938,
+              "Project_Name": "Pell Road",
+              "List": "A",
+              "created_user": "NDUNNAM",
+              "created_date": 1797628531000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797629016000,
+              "AcquisitionType": "Fee Simple",
+              "GlobalID": "{B8EA4235-4732-4F2F-A1CC-68C233058DA0}",
+              "GIS_Acres": 19.4,
+              "Shape.STArea()": 102615.81394642,
+              "Shape.STLength()": 1372.6528016317093
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{CDE1A5B8-440E-4074-A813-E4E1A50423DE}",
+          "label": "Colony Road",
+          "acres": 10.2,
+          "properties": [
+            {
+              "Acreage": 10.22967672,
+              "Project_Name": "Colony Road",
+              "List": "A",
+              "created_user": "NDUNNAM",
+              "created_date": 1797628531000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797629016000,
+              "AcquisitionType": "Fee Simple",
+              "GlobalID": "{CDE1A5B8-440E-4074-A813-E4E1A50423DE}",
+              "GIS_Acres": 10.2,
+              "Shape.STArea()": 54260.25904096,
+              "Shape.STLength()": 931.8382287330297
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{FE0F2B3B-A211-403B-9484-ECF3942C2B20}",
+          "label": "Oak Hill IRL",
+          "acres": 30.1,
+          "properties": [
+            {
+              "Acreage": 30.13916044,
+              "Project_Name": "Oak Hill IRL",
+              "List": "A",
+              "created_user": "NDUNNAM",
+              "created_date": 1797628531000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1797629016000,
+              "AcquisitionType": "Fee Simple",
+              "GlobalID": "{FE0F2B3B-A211-403B-9484-ECF3942C2B20}",
+              "GIS_Acres": 30.1,
+              "Shape.STArea()": 159415.972566595,
+              "Shape.STLength()": 3961.0562449750983
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        }
+      ],
+      "removed": [],
+      "changed": [],
+      "rekeyed": []
+    }
+  }
+}
