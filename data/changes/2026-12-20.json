@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-20",
+  "compared": {
+    "from": "2026-12-19",
+    "to": "2026-12-20"
+  },
+  "total": 13,
+  "layers": {
+    "conservation_lands": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "key": "373600000040",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "pieces_before": [
+            {
+              "PID": "373600000040",
+              "OWNER": "SJRWMD",
+              "MANAGER": "County of Volusia Resource Stewardship",
+              "CONSERVE_NAME": "Lake George Forest and Wildlife Management Area",
+              "USECODE": "Public Conservation Land",
+              "ALIASNAME": "Morgenstern",
+              "DATE_ACQUIRED": "09/17/2025",
+              "ConservationArea": null,
+              "ACREAGE": 10.83860383,
+              "Acquisition_Area": "Florida Wildlife Corridor",
+              "ECHO_Map": "Yes",
+              "URL": "https://www.volusia.org/services/community-services/resource-stewardship/land-management/conservation-lands-map/lake-george-forest-and-wildlife-conservation-area.stml",
+              "Shape.STArea()": 472129.58285,
+              "Shape.STLength()": 2787.3039531472295
+            },
+            {
+              "PID": "373600000040",
+              "OWNER": "SJRWMD",
+              "MANAGER": "County of Volusia Resource Stewardship",
+              "CONSERVE_NAME": "Lake George Forest and Wildlife Management Area",
+              "USECODE": "Public Conservation Land",
+              "ALIASNAME": "Morgenstern",
+              "DATE_ACQUIRED": "09/17/2025",
+              "ConservationArea": null,
+              "ACREAGE": 10.83869641,
+              "Acquisition_Area": "Florida Wildlife Corridor",
+              "ECHO_Map": "Yes",
+              "URL": "https://www.volusia.org/services/community-services/resource-stewardship/land-management/conservation-lands-map/lake-george-forest-and-wildlife-conservation-area.stml",
+              "Shape.STArea()": 472133.615457,
+              "Shape.STLength()": 2787.315691792283
+            }
+          ],
+          "pieces_after": [
+            {
+              "PID": "373600000040",
+              "OWNER": "SJRWMD",
+              "MANAGER": "County of Volusia Resource Stewardship",
+              "CONSERVE_NAME": "Lake George Forest and Wildlife Management Area",
+              "USECODE": "Public Conservation Land",
+              "ALIASNAME": "Morgenstern",
+              "DATE_ACQUIRED": "09/17/2025",
+              "ConservationArea": null,
+              "ACREAGE": 10.83860383,
+              "Acquisition_Area": "Florida Wildlife Corridor",
+              "ECHO_Map": "Yes",
+              "URL": "https://www.volusia.org/services/community-services/resource-stewardship/land-management/conservation-lands-map/lake-george-forest-and-wildlife-conservation-area.stml",
+              "Shape.STArea()": 472129.58285,
+              "Shape.STLength()": 2787.3039531472295
+            }
+          ],
+          "geometry_changed": true
+        },
+        {
+          "key": "373600000041",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 20.00241174,
+              "to": 20.00015006
+            },
+            "Shape.STArea()": {
+              "from": 871301.471674,
+              "to": 871206.53665
+            },
+            "Shape.STLength()": {
+              "from": 6337.126181971298,
+              "to": 6337.125899039956
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "373600000050",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 8.68137123,
+              "to": 6.61298443
+            },
+            "Shape.STArea()": {
+              "from": 378421.3468925,
+              "to": 288061.60165
+            },
+            "Shape.STLength()": {
+              "from": 3108.791371163731,
+              "to": 2722.1083002779314
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "373900000010",
+          "label": "Lake George Conservation Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 296.10711995,
+              "to": 298.15244505
+            },
+            "Shape.STArea()": {
+              "from": 12898426.1450245,
+              "to": 12987520.50655
+            },
+            "Shape.STLength()": {
+              "from": 15134.334241176546,
+              "to": 15250.171191395833
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "374000000010",
+          "label": "Lake George Conservation Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 82.86860138,
+              "to": 82.11254242
+            },
+            "Shape.STArea()": {
+              "from": 3609756.2763165,
+              "to": 3572031.39515
+            },
+            "Shape.STLength()": {
+              "from": 8406.769704373668,
+              "to": 8418.100521016484
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "374000000011",
+          "label": "Lake George Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 227646.7731535,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 5.22607171,
+              "to": 4.72880231
+            },
+            "Shape.STArea()": {
+              "from": 227741.8945785,
+              "to": 208981.76455
+            },
+            "Shape.STLength()": {
+              "from": 2358.374268645607,
+              "to": 2227.0078131834275
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "374000000012",
+          "label": "Lake George Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 1121376.36264292,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 25.74336199,
+              "to": 32.42479434
+            },
+            "Shape.STArea()": {
+              "from": 1121697.2023345,
+              "to": 1412424.0415
+            },
+            "Shape.STLength()": {
+              "from": 4892.562656567671,
+              "to": 5405.1516448710245
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "374000000013",
+          "label": "Lake George Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 232793.32846999,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 5.34422084,
+              "to": 5.41707741
+            },
+            "URL": {
+              "from": "https://www.sjrwmd.com/lands/recreation/lake-george/",
+              "to": null
+            },
+            "Shape.STArea()": {
+              "from": 232859.730108,
+              "to": 235967.8918
+            },
+            "Shape.STLength()": {
+              "from": 2791.68369883417,
+              "to": 2760.138947703914
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "374000000014",
+          "label": "Lake George Conservation Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 2.0983677,
+              "to": 1.99994241
+            },
+            "Shape.STArea()": {
+              "from": 91404.8971345,
+              "to": 83203.4148
+            },
+            "Shape.STLength()": {
+              "from": 1308.1281635230716,
+              "to": 1262.8858989610121
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "374000000015",
+          "label": "Lake George Conservation Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 79.01012313,
+              "to": 76.69444622
+            },
+            "Shape.STArea()": {
+              "from": 3441680.963599,
+              "to": 3340810.07715
+            },
+            "Shape.STLength()": {
+              "from": 9519.060744166558,
+              "to": 9393.799864923041
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "374000000016",
+          "label": "Lake George Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 9917651.61255053,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 227.67886325,
+              "to": 236.65239111
+            },
+            "Shape.STArea()": {
+              "from": 9918359.9482565,
+              "to": 10309564.52475
+            },
+            "Shape.STLength()": {
+              "from": 18300.82611488211,
+              "to": 18323.679479655242
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "374000000070",
+          "label": "Lake George Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 1846067.84443492,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 42.38005576,
+              "to": 42.45797957
+            },
+            "Shape.STArea()": {
+              "from": 1845841.589602,
+              "to": 1849469.5901
+            },
+            "Shape.STLength()": {
+              "from": 6328.824495841986,
+              "to": 6302.720740068571
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "380100000010",
+          "label": "Haw Creek Preserve State Park",
+          "pieces_before": [
+            {
+              "PID": "380100000010",
+              "OWNER": "State",
+              "MANAGER": "State",
+              "CONSERVE_NAME": "Haw Creek Preserve State Park",
+              "USECODE": "Public Conservation Land",
+              "ALIASNAME": null,
+              "DATE_ACQUIRED": "12/01/1976",
+              "ConservationArea": null,
+              "ACREAGE": 209.62213721,
+              "Acquisition_Area": "Florida Wildlife Corridor",
+              "ECHO_Map": "Yes",
+              "URL": "https://www.floridastateparks.org/parks-and-trails/haw-creek-preserve-state-park",
+              "Shape.STArea()": 9131140.2966685,
+              "Shape.STLength()": 16405.249026081598
+            }
+          ],
+          "pieces_after": [
+            {
+              "PID": "380100000010",
+              "OWNER": "State",
+              "MANAGER": "State",
+              "CONSERVE_NAME": "Haw Creek Preserve State Park",
+              "USECODE": "Public Conservation Land",
+              "ALIASNAME": null,
+              "DATE_ACQUIRED": "12/01/1976",
+              "ConservationArea": null,
+              "ACREAGE": 193.01460969,
+              "Acquisition_Area": "Florida Wildlife Corridor",
+              "ECHO_Map": "Yes",
+              "URL": "https://www.floridastateparks.org/parks-and-trails/haw-creek-preserve-state-park",
+              "Shape.STArea()": 8407716.39825,
+              "Shape.STLength()": 15449.187284884218
+            },
+            {
+              "PID": "380100000010",
+              "OWNER": "State",
+              "MANAGER": "State",
+              "CONSERVE_NAME": "Haw Creek Preserve State Park",
+              "USECODE": "Public Conservation Land",
+              "ALIASNAME": null,
+              "DATE_ACQUIRED": "12/01/1976",
+              "ConservationArea": null,
+              "ACREAGE": 209.62213721,
+              "Acquisition_Area": "Florida Wildlife Corridor",
+              "ECHO_Map": "Yes",
+              "URL": "https://www.floridastateparks.org/parks-and-trails/haw-creek-preserve-state-park",
+              "Shape.STArea()": 9131140.2966685,
+              "Shape.STLength()": 16405.249026081598
+            }
+          ],
+          "geometry_changed": true
+        }
+      ],
+      "rekeyed": []
+    }
+  }
+}
