@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-21",
+  "compared": {
+    "from": "2026-12-20",
+    "to": "2026-12-21"
+  },
+  "total": 2,
+  "layers": {
+    "parcel_ownership": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "key": "841600000050",
+          "label": "BOARD OF TRUSTEES OF THE IMPROVEMENT",
+          "fields": {
+            "CALCACRES": {
+              "from": 14,
+              "to": 6.15
+            }
+          },
+          "geometry_changed": false
+        },
+        {
+          "key": "844100000010",
+          "label": "BOARD OF TRUSTEES OF THE IMPROVEMENT",
+          "fields": {
+            "CALCACRES": {
+              "from": 72.9,
+              "to": 85
+            }
+          },
+          "geometry_changed": false
+        }
+      ],
+      "rekeyed": []
+    }
+  }
+}
