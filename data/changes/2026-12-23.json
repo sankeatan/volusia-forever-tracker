@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-23",
+  "compared": {
+    "from": "2026-12-22",
+    "to": "2026-12-23"
+  },
+  "total": 10,
+  "layers": {
+    "vf_applicants": {
+      "added": [
+        {
+          "key": "{0B0DCB3F-5D21-42D1-AB97-B520AE8AAFA0}",
+          "label": "Haulover Blvd",
+          "acres": 10.95,
+          "properties": [
+            {
+              "Tracking_No": "2027-1-1831",
+              "ProjectName": "Haulover Blvd",
+              "OwnerName": "Jason Pagan",
+              "PropertyLocation": "813054000031",
+              "Applicant": "Jason Pagan",
+              "Acres": 10.95432663,
+              "Type": "FS",
+              "ESL_Forest_Farm": "ESL",
+              "Applicant_Nominee": "Applicant",
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1798031969000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1798032412000,
+              "GlobalID": "{0B0DCB3F-5D21-42D1-AB97-B520AE8AAFA0}",
+              "SHAPE.STArea()": 58104.26470257,
+              "SHAPE.STLength()": 1047.1305900375187
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{1E727097-B8DB-4BEF-9CF0-DE9F1DE576D4}",
+          "label": "Dirksen Drive",
+          "acres": 19.92,
+          "properties": [
+            {
+              "Tracking_No": "2027-1-1932",
+              "ProjectName": "Dirksen Drive",
+              "OwnerName": "Saundra Gray",
+              "PropertyLocation": "900300000360",
+              "Applicant": "Rick McBride",
+              "Acres": 19.92010589,
+              "Type": "FS",
+              "ESL_Forest_Farm": "ESL",
+              "Applicant_Nominee": "Applicant",
+              "FloridaForeverProjectArea": null,
+              "Notes": "McBride is licensed agent representing the owner",
+              "created_user": "NDUNNAM",
+              "created_date": 1798031038000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1798032489000,
+              "GlobalID": "{1E727097-B8DB-4BEF-9CF0-DE9F1DE576D4}",
+              "SHAPE.STArea()": 105489.24910107,
+              "SHAPE.STLength()": 2051.4658019053354
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{43768487-A7D4-45E5-BFA3-E6D38E93B133}",
+          "label": "Dirksen Drive",
+          "acres": 16.93,
+          "properties": [
+            {
+              "Tracking_No": "2027-1-1932",
+              "ProjectName": "Dirksen Drive",
+              "OwnerName": "Saundra Gray",
+              "PropertyLocation": "900200000250",
+              "Applicant": "Rick McBride",
+              "Acres": 16.93478246,
+              "Type": "FS",
+              "ESL_Forest_Farm": "ESL",
+              "Applicant_Nominee": "Applicant",
+              "FloridaForeverProjectArea": null,
+              "Notes": "McBride is licensed agent representing the owner",
+              "created_user": "NDUNNAM",
+              "created_date": 1798031038000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1798032494000,
+              "GlobalID": "{43768487-A7D4-45E5-BFA3-E6D38E93B133}",
+              "SHAPE.STArea()": 89681.677271165,
+              "SHAPE.STLength()": 1214.5423825321413
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{710E9E60-377B-4B5B-8747-830C29F0CE8C}",
+          "label": "Haulover Blvd",
+          "acres": 14.04,
+          "properties": [
+            {
+              "Tracking_No": "2027-1-1831",
+              "ProjectName": "Haulover Blvd",
+              "OwnerName": "Jason Pagan",
+              "PropertyLocation": "813054000030",
+              "Applicant": "Jason Pagan",
+              "Acres": 14.03976932,
+              "Type": "FS",
+              "ESL_Forest_Farm": "ESL",
+              "Applicant_Nominee": "Applicant",
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1798031969000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1798032414000,
+              "GlobalID": "{710E9E60-377B-4B5B-8747-830C29F0CE8C}",
+              "SHAPE.STArea()": 74484.478255005,
+              "SHAPE.STLength()": 1363.6164562705992
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "{D24980DD-F44C-423F-8028-507433DCCDEF}",
+          "label": "Haulover Blvd",
+          "acres": 11.48,
+          "properties": [
+            {
+              "Tracking_No": "2027-1-1831",
+              "ProjectName": "Haulover Blvd",
+              "OwnerName": "Jason Pagan",
+              "PropertyLocation": "813054000032",
+              "Applicant": "Jason Pagan",
+              "Acres": 11.4781491,
+              "Type": "FS",
+              "ESL_Forest_Farm": "ESL",
+              "Applicant_Nominee": "Applicant",
+              "FloridaForeverProjectArea": null,
+              "Notes": null,
+              "created_user": "NDUNNAM",
+              "created_date": 1798031969000,
+              "last_edited_user": "NDUNNAM",
+              "last_edited_date": 1798032410000,
+              "GlobalID": "{D24980DD-F44C-423F-8028-507433DCCDEF}",
+              "SHAPE.STArea()": 60882.894842295,
+              "SHAPE.STLength()": 1039.306458984774
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        }
+      ],
+      "removed": [],
+      "changed": [],
+      "rekeyed": []
+    },
+    "parcel_ownership": {
+      "added": [
+        {
+          "key": "813054000030",
+          "label": "PAGAN JASON",
+          "acres": 14.09,
+          "properties": [
+            {
+              "PID": "813054000030",
+              "ALTKEY": 2854634,
+              "OWNER1": "PAGAN JASON",
+              "OWNER2": null,
+              "PC": "9600",
+              "PC_DESC": "WASTE LAND/DRAINAGE/BORROW PITS",
+              "LASTSALEDT": 1665547200000,
+              "LASTSALEPRICE": 100,
+              "CALCACRES": 14.09,
+              "TRACKED_AS": "applicant"
+            }
+          ]
+        },
+        {
+          "key": "813054000031",
+          "label": "PAGAN JASON",
+          "acres": 11.03,
+          "properties": [
+            {
+              "PID": "813054000031",
+              "ALTKEY": 5678741,
+              "OWNER1": "PAGAN JASON",
+              "OWNER2": null,
+              "PC": "9600",
+              "PC_DESC": "WASTE LAND/DRAINAGE/BORROW PITS",
+              "LASTSALEDT": 1665547200000,
+              "LASTSALEPRICE": 100,
+              "CALCACRES": 11.03,
+              "TRACKED_AS": "applicant"
+            }
+          ]
+        },
+        {
+          "key": "813054000032",
+          "label": "PAGAN JASON",
+          "acres": 11.42,
+          "properties": [
+            {
+              "PID": "813054000032",
+              "ALTKEY": 5678750,
+              "OWNER1": "PAGAN JASON",
+              "OWNER2": null,
+              "PC": "9600",
+              "PC_DESC": "WASTE LAND/DRAINAGE/BORROW PITS",
+              "LASTSALEDT": 1665547200000,
+              "LASTSALEPRICE": 100,
+              "CALCACRES": 11.42,
+              "TRACKED_AS": "applicant"
+            }
+          ]
+        },
+        {
+          "key": "900200000250",
+          "label": "GRAY J CHARLES",
+          "acres": 18.22,
+          "properties": [
+            {
+              "PID": "900200000250",
+              "ALTKEY": 5064921,
+              "OWNER1": "GRAY J CHARLES",
+              "OWNER2": null,
+              "PC": "9500",
+              "PC_DESC": "RIVERS/LAKES",
+              "LASTSALEDT": 921470400000,
+              "LASTSALEPRICE": 10,
+              "CALCACRES": 18.22,
+              "TRACKED_AS": "applicant"
+            }
+          ]
+        },
+        {
+          "key": "900300000360",
+          "label": "GRAY J CHARLES",
+          "acres": 21.3,
+          "properties": [
+            {
+              "PID": "900300000360",
+              "ALTKEY": 5444708,
+              "OWNER1": "GRAY J CHARLES",
+              "OWNER2": null,
+              "PC": "9500",
+              "PC_DESC": "RIVERS/LAKES",
+              "LASTSALEDT": 921470400000,
+              "LASTSALEPRICE": 10,
+              "CALCACRES": 21.3,
+              "TRACKED_AS": "applicant"
+            }
+          ]
+        }
+      ],
+      "removed": [],
+      "changed": [],
+      "rekeyed": []
+    }
+  }
+}
