@@ -1,9 +1,7 @@
 {
-  "ok": false,
-  "last_attempt": "2026-12-30T23:01:54.458Z",
-  "last_success": "2026-12-29T18:54:51.690Z",
-  "last_snapshot": "2026-12-29",
-  "errors": [
-    "vf_acquisitions: expected undefined features, got 0"
-  ]
+  "ok": true,
+  "last_attempt": "2026-12-31T18:51:48.368Z",
+  "last_success": "2026-12-31T18:51:48.368Z",
+  "last_snapshot": "2026-12-31",
+  "errors": []
 }

@@ -1,0 +1,1394 @@
+{
+  "date": "2026-12-31",
+  "compared": {
+    "from": "2026-12-29",
+    "to": "2026-12-31"
+  },
+  "total": 63,
+  "layers": {
+    "conservation_lands": {
+      "added": [
+        {
+          "key": "921300000010",
+          "label": "Deep Creek Reserve",
+          "acres": 9.44,
+          "properties": [
+            {
+              "PID": "921300000010",
+              "OWNER": "Private",
+              "MANAGER": "Private",
+              "CONSERVE_NAME": "Deep Creek Reserve",
+              "USECODE": "Private Property Encumbered by a Public Agricultural Easement",
+              "ALIASNAME": null,
+              "DATE_ACQUIRED": null,
+              "ConservationArea": null,
+              "ACREAGE": 9.43876075,
+              "Acquisition_Area": "Volusia Conservation Corridor-Florida Wildlife Corridor",
+              "ECHO_Map": "No",
+              "URL": null,
+              "Shape.STArea()": 411152.41825,
+              "Shape.STLength()": 3126.457394430688
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "921300000030",
+          "label": "Deep Creek Reserve",
+          "acres": 20.23,
+          "properties": [
+            {
+              "PID": "921300000030",
+              "OWNER": "Private",
+              "MANAGER": "Private",
+              "CONSERVE_NAME": "Deep Creek Reserve",
+              "USECODE": "Private Property Encumbered by a Public Agricultural Easement",
+              "ALIASNAME": null,
+              "DATE_ACQUIRED": null,
+              "ConservationArea": null,
+              "ACREAGE": 20.23069418,
+              "Acquisition_Area": "Volusia Conservation Corridor-Florida Wildlife Corridor",
+              "ECHO_Map": "No",
+              "URL": null,
+              "Shape.STArea()": 881249.03855,
+              "Shape.STLength()": 5882.916299367826
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "921301010010",
+          "label": "Deep Creek Reserve",
+          "acres": 159.19,
+          "properties": [
+            {
+              "PID": "921301010010",
+              "OWNER": "Private",
+              "MANAGER": "Private",
+              "CONSERVE_NAME": "Deep Creek Reserve",
+              "USECODE": "Private Property Encumbered by a Public Agricultural Easement",
+              "ALIASNAME": null,
+              "DATE_ACQUIRED": null,
+              "ConservationArea": null,
+              "ACREAGE": 159.19065907,
+              "Acquisition_Area": "Volusia Conservation Corridor-Florida Wildlife Corridor",
+              "ECHO_Map": "No",
+              "URL": null,
+              "Shape.STArea()": 6934345.109,
+              "Shape.STLength()": 10534.61177607164
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        },
+        {
+          "key": "921301040010",
+          "label": "Deep Creek Reserve",
+          "acres": 93.37,
+          "properties": [
+            {
+              "PID": "921301040010",
+              "OWNER": "Private",
+              "MANAGER": "Private",
+              "CONSERVE_NAME": "Deep Creek Reserve",
+              "USECODE": "Private Property Encumbered by a Public Agricultural Easement",
+              "ALIASNAME": null,
+              "DATE_ACQUIRED": null,
+              "ConservationArea": null,
+              "ACREAGE": 93.37128828,
+              "Acquisition_Area": "Volusia Conservation Corridor-Florida Wildlife Corridor",
+              "ECHO_Map": "No",
+              "URL": null,
+              "Shape.STArea()": 4067253.3173,
+              "Shape.STLength()": 9181.796747041664
+            }
+          ],
+          "coverage": {
+            "status": "new",
+            "share": 0,
+            "by": []
+          }
+        }
+      ],
+      "removed": [],
+      "changed": [
+        {
+          "key": "324200000200",
+          "label": "Tomoka State Park",
+          "pieces_before": [
+            {
+              "PID": "324200000200",
+              "OWNER": "State",
+              "MANAGER": "State",
+              "CONSERVE_NAME": "Tomoka State Park",
+              "USECODE": "Public Conservation Land",
+              "ALIASNAME": "Johns Island",
+              "DATE_ACQUIRED": "01/15/1988",
+              "ConservationArea": null,
+              "ACREAGE": 502.38127581,
+              "Acquisition_Area": null,
+              "ECHO_Map": "Yes",
+              "URL": "https://www.floridastateparks.org/Tomoka",
+              "Shape.STArea()": 21826833.252,
+              "Shape.STLength()": 22302.30289083778
+            },
+            {
+              "PID": "324200000200",
+              "OWNER": null,
+              "MANAGER": null,
+              "CONSERVE_NAME": null,
+              "USECODE": null,
+              "ALIASNAME": null,
+              "DATE_ACQUIRED": null,
+              "ConservationArea": null,
+              "ACREAGE": null,
+              "Acquisition_Area": null,
+              "ECHO_Map": null,
+              "URL": null,
+              "Shape.STArea()": 21826833.252,
+              "Shape.STLength()": 22302.30289083778
+            }
+          ],
+          "pieces_after": [
+            {
+              "PID": "324200000200",
+              "OWNER": "State",
+              "MANAGER": "State",
+              "CONSERVE_NAME": "Tomoka State Park",
+              "USECODE": "Public Conservation Land",
+              "ALIASNAME": "Johns Island",
+              "DATE_ACQUIRED": "01/15/1988",
+              "ConservationArea": null,
+              "ACREAGE": 502.38127581,
+              "Acquisition_Area": null,
+              "ECHO_Map": "Yes",
+              "URL": "https://www.floridastateparks.org/Tomoka",
+              "Shape.STArea()": 21826833.252,
+              "Shape.STLength()": 22302.30289083778
+            }
+          ],
+          "geometry_changed": true
+        },
+        {
+          "key": "380100000010",
+          "label": "Haw Creek Preserve State Park",
+          "pieces_before": [
+            {
+              "PID": "380100000010",
+              "OWNER": "State",
+              "MANAGER": "State",
+              "CONSERVE_NAME": "Haw Creek Preserve State Park",
+              "USECODE": "Public Conservation Land",
+              "ALIASNAME": null,
+              "DATE_ACQUIRED": "12/01/1976",
+              "ConservationArea": null,
+              "ACREAGE": 193.01460969,
+              "Acquisition_Area": "Florida Wildlife Corridor",
+              "ECHO_Map": "Yes",
+              "URL": "https://www.floridastateparks.org/parks-and-trails/haw-creek-preserve-state-park",
+              "Shape.STArea()": 8407716.39825,
+              "Shape.STLength()": 15449.187284884218
+            },
+            {
+              "PID": "380100000010",
+              "OWNER": "State",
+              "MANAGER": "State",
+              "CONSERVE_NAME": "Haw Creek Preserve State Park",
+              "USECODE": "Public Conservation Land",
+              "ALIASNAME": null,
+              "DATE_ACQUIRED": "12/01/1976",
+              "ConservationArea": null,
+              "ACREAGE": 209.62213721,
+              "Acquisition_Area": "Florida Wildlife Corridor",
+              "ECHO_Map": "Yes",
+              "URL": "https://www.floridastateparks.org/parks-and-trails/haw-creek-preserve-state-park",
+              "Shape.STArea()": 9131140.2966685,
+              "Shape.STLength()": 16405.249026081598
+            }
+          ],
+          "pieces_after": [
+            {
+              "PID": "380100000010",
+              "OWNER": "State",
+              "MANAGER": "State",
+              "CONSERVE_NAME": "Haw Creek Preserve State Park",
+              "USECODE": "Public Conservation Land",
+              "ALIASNAME": null,
+              "DATE_ACQUIRED": "12/01/1976",
+              "ConservationArea": null,
+              "ACREAGE": 193.01460969,
+              "Acquisition_Area": "Florida Wildlife Corridor",
+              "ECHO_Map": "Yes",
+              "URL": "https://www.floridastateparks.org/parks-and-trails/haw-creek-preserve-state-park",
+              "Shape.STArea()": 8407716.39825,
+              "Shape.STLength()": 15449.187284884218
+            }
+          ],
+          "geometry_changed": true
+        },
+        {
+          "key": "380200000010",
+          "label": "Haw Creek Preserve State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 1.510913,
+              "to": 0.90732025
+            },
+            "Shape.STArea()": {
+              "from": 65815.370224,
+              "to": 39522.8703
+            },
+            "Shape.STLength()": {
+              "from": 1182.2743444502544,
+              "to": 1024.4792179233416
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "381100000010",
+          "label": "Haw Creek Preserve State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 220.30687402,
+              "to": 206.6668273
+            },
+            "Shape.STArea()": {
+              "from": 9596567.432127,
+              "to": 9002406.99715
+            },
+            "Shape.STLength()": {
+              "from": 19973.917290551828,
+              "to": 19794.389524362265
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "381200000010",
+          "label": "Haw Creek Preserve State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 28218761.27503699,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 647.81621098,
+              "to": 649.35829039
+            },
+            "Shape.STArea()": {
+              "from": 28218761.2750365,
+              "to": 28286047.1295
+            },
+            "Shape.STLength()": {
+              "from": 21249.68211564396,
+              "to": 21277.051741083244
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "381300000010",
+          "label": "Haw Creek Preserve State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 14395980.55110253,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 330.4875605,
+              "to": 329.9138175
+            },
+            "Shape.STArea()": {
+              "from": 14395980.5511025,
+              "to": 14371045.8902
+            },
+            "Shape.STLength()": {
+              "from": 16016.59138220992,
+              "to": 16061.486731265652
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "381300000020",
+          "label": "Crescent Lake Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 14585235.83544344,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 334.83228137,
+              "to": 325.8770195
+            },
+            "Shape.STArea()": {
+              "from": 14585064.735381,
+              "to": 14195202.96955
+            },
+            "Shape.STLength()": {
+              "from": 16102.296159566455,
+              "to": 16029.416490144718
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "381400000010",
+          "label": "Haw Creek Preserve State Park",
+          "fields": {
+            "ALIASNAME": {
+              "from": " ",
+              "to": null
+            },
+            "ConservationArea": {
+              "from": 14602896.21905617,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 335.23770961,
+              "to": 329.06268051
+            },
+            "Shape.STArea()": {
+              "from": 14602904.4140305,
+              "to": 14333970.3629
+            },
+            "Shape.STLength()": {
+              "from": 16167.693966514227,
+              "to": 16089.698334787214
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "381400000020",
+          "label": "Crescent Lake Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 14389855.8036421,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 330.34695508,
+              "to": 324.73157957
+            },
+            "Shape.STArea()": {
+              "from": 14389855.803642,
+              "to": 14145307.60605
+            },
+            "Shape.STLength()": {
+              "from": 16063.999800534917,
+              "to": 15981.05711289251
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "381500000010",
+          "label": "Crescent Lake Conservation Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 203.76654013,
+              "to": 207.95927743
+            },
+            "Shape.STArea()": {
+              "from": 8876034.9838455,
+              "to": 9058706.1249
+            },
+            "Shape.STLength()": {
+              "from": 15759.095999480463,
+              "to": 15442.63520854897
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "381500000020",
+          "label": "Crescent Lake Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 1825206.44361061,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 41.90114198,
+              "to": 33.93678944
+            },
+            "Shape.STArea()": {
+              "from": 1825206.4436105,
+              "to": 1478286.5482
+            },
+            "Shape.STLength()": {
+              "from": 8761.335721895468,
+              "to": 7993.52134411324
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "381500000040",
+          "label": "Crescent Lake Conservation Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 340.33572557,
+              "to": 320.76456957
+            },
+            "Shape.STArea()": {
+              "from": 14824965.491434,
+              "to": 13972504.6506
+            },
+            "Shape.STLength()": {
+              "from": 16305.219195824626,
+              "to": 15857.071557990574
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "381600000010",
+          "label": "Crescent Lake Conservation Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 199.4037418,
+              "to": 193.89038031
+            },
+            "Shape.STArea()": {
+              "from": 8685945.7859745,
+              "to": 8445864.96615
+            },
+            "Shape.STLength()": {
+              "from": 12367.135997714606,
+              "to": 12237.88985568623
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "381600000030",
+          "label": "Crescent Lake Conservation Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 41.76059286,
+              "to": 41.80166973
+            },
+            "Shape.STArea()": {
+              "from": 1819102.0873585,
+              "to": 1820880.73365
+            },
+            "Shape.STLength()": {
+              "from": 5395.627250714603,
+              "to": 5398.209716032405
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "382100000010",
+          "label": "Crescent Lake Conservation Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 79.66122932,
+              "to": 80.67455584
+            },
+            "Shape.STArea()": {
+              "from": 3470031.514112,
+              "to": 3514183.6522
+            },
+            "Shape.STLength()": {
+              "from": 7920.4616713526675,
+              "to": 7954.748619059428
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "382200000010",
+          "label": "Crescent Lake Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 1790088.16948796,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 41.09493411,
+              "to": 35.50709029
+            },
+            "Shape.STArea()": {
+              "from": 1790088.169488,
+              "to": 1546688.8529
+            },
+            "Shape.STLength()": {
+              "from": 5352.012430396732,
+              "to": 4976.508437928695
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "382200000020",
+          "label": "Crescent Lake Conservation Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 500.18862944,
+              "to": 490.92152038
+            },
+            "Shape.STArea()": {
+              "from": 21788112.6781235,
+              "to": 21384541.42795
+            },
+            "Shape.STLength()": {
+              "from": 24610.63229244083,
+              "to": 23942.586315281827
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "382300000010",
+          "label": "Crescent Lake Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 28144597.53561798,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 646.11363899,
+              "to": 646.13937542
+            },
+            "Shape.STArea()": {
+              "from": 28142611.925775,
+              "to": 28145831.1932
+            },
+            "Shape.STLength()": {
+              "from": 21220.513800566663,
+              "to": 21221.28766403941
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "382400000010",
+          "label": "Crescent Lake Conservation Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 650.61191572,
+              "to": 655.91512434
+            },
+            "Shape.STArea()": {
+              "from": 28340655.048714,
+              "to": 28571662.81605
+            },
+            "Shape.STLength()": {
+              "from": 21294.970552063598,
+              "to": 21381.422539203635
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "382500000020",
+          "label": "Crescent Lake Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 272910.15336015,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 6.2651801,
+              "to": 6.12941966
+            },
+            "Shape.STArea()": {
+              "from": 272925.762545,
+              "to": 266997.5202
+            },
+            "Shape.STLength()": {
+              "from": 11014.150450272651,
+              "to": 10780.875973596589
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "383100000160",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 9.59163359,
+              "to": 8.60241863
+            },
+            "Shape.STArea()": {
+              "from": 417811.559037,
+              "to": 374721.35535
+            },
+            "Shape.STLength()": {
+              "from": 3801.433440011493,
+              "to": 3724.258100962054
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "383100000161",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 25.0652909,
+              "to": 24.80661026
+            },
+            "Shape.STArea()": {
+              "from": 1092224.788562,
+              "to": 1080575.9428
+            },
+            "Shape.STLength()": {
+              "from": 6010.423278334074,
+              "to": 6013.424854864538
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "383100000170",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 15.70939464,
+              "to": 18.22691215
+            },
+            "Shape.STArea()": {
+              "from": 684294.9059135,
+              "to": 793964.2931
+            },
+            "Shape.STLength()": {
+              "from": 4388.625842125546,
+              "to": 4568.511657015996
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "383200000370",
+          "label": "Small Lot Acquisition",
+          "fields": {
+            "ConservationArea": {
+              "from": 26844.45093098,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.61508496,
+              "to": 0.615085
+            },
+            "Shape.STArea()": {
+              "from": 26793.1007295,
+              "to": 24182.37695
+            },
+            "Shape.STLength()": {
+              "from": 665.618772214601,
+              "to": 657.8393692305275
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "383203030110",
+          "label": "Small Lot Acquisition",
+          "fields": {
+            "ConservationArea": {
+              "from": 6249.9758405,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.14348028,
+              "to": 0.14343645
+            },
+            "Shape.STArea()": {
+              "from": 6250.000822,
+              "to": 6248.0919
+            },
+            "Shape.STLength()": {
+              "from": 350.0013730307354,
+              "to": 349.9735899925513
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "383400000050",
+          "label": "Small Lot Acquisition",
+          "fields": {
+            "ConservationArea": {
+              "from": 247085.45083,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 5.67462319,
+              "to": 5.64043071
+            },
+            "Shape.STArea()": {
+              "from": 247186.586355,
+              "to": 245697.16185
+            },
+            "Shape.STLength()": {
+              "from": 2015.7793551246475,
+              "to": 2009.9872338925206
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "402900000015",
+          "label": "Heart Island Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 24557858.72873079,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 563.77311663,
+              "to": 548.00436051
+            },
+            "Shape.STArea()": {
+              "from": 24557881.6643105,
+              "to": 23871069.944
+            },
+            "Shape.STLength()": {
+              "from": 19887.317371668865,
+              "to": 19610.41632673704
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "403000000010",
+          "label": "Heart Island Conservation Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 28371378.24174063,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 651.31982846,
+              "to": 640.4112643
+            },
+            "Shape.STArea()": {
+              "from": 28371378.609358,
+              "to": 27896314.67295
+            },
+            "Shape.STLength()": {
+              "from": 21313.479128965053,
+              "to": 21130.873616582394
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "403100000010",
+          "label": "Argos US Forest Invest Reit LP",
+          "fields": {
+            "ConservationArea": {
+              "from": 14802609.1325778,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 339.82250558,
+              "to": 339.53151324
+            },
+            "Shape.STArea()": {
+              "from": 14802607.5356475,
+              "to": 14789992.71665
+            },
+            "Shape.STLength()": {
+              "from": 16935.53806574297,
+              "to": 16925.020621349893
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "403200000010",
+          "label": "Argos US Forest Invest Reit LP",
+          "fields": {
+            "ConservationArea": {
+              "from": 15025912.09012131,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 344.94885661,
+              "to": 347.11319479
+            },
+            "Shape.STArea()": {
+              "from": 15025754.386668,
+              "to": 15120250.7651
+            },
+            "Shape.STLength()": {
+              "from": 17719.069940757792,
+              "to": 17756.14419056474
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "41270600000A",
+          "label": "Hunters Ridge",
+          "fields": {
+            "ACREAGE": {
+              "from": 23.25807849,
+              "to": 23.87847752
+            },
+            "Shape.STArea()": {
+              "from": 1013121.899057,
+              "to": 1040370.19065
+            },
+            "Shape.STLength()": {
+              "from": 6068.557437890806,
+              "to": 6381.95227867169
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "412800000020",
+          "label": "Hunters Ridge Conservation Property",
+          "fields": {
+            "ACREAGE": {
+              "from": 45.59306708,
+              "to": 46.58472991
+            },
+            "Shape.STArea()": {
+              "from": 1986144.8786485,
+              "to": 2069500.35655
+            },
+            "Shape.STLength()": {
+              "from": 5965.339647425782,
+              "to": 6035.010732010626
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "412800000060",
+          "label": "Tiger Bay State Forest",
+          "fields": {
+            "ACREAGE": {
+              "from": 213.27843093,
+              "to": 213.35290214
+            },
+            "Shape.STArea()": {
+              "from": 9290363.928219,
+              "to": 9293607.8915
+            },
+            "Shape.STLength()": {
+              "from": 12778.8225195709,
+              "to": 12775.126340136369
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "412900000011",
+          "label": "Tiger Bay State Forest",
+          "fields": {
+            "ConservationArea": {
+              "from": 11646151.87533997,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 267.35992792,
+              "to": 266.96007325
+            },
+            "Shape.STArea()": {
+              "from": 11646412.1931255,
+              "to": 11630630.6142
+            },
+            "Shape.STLength()": {
+              "from": 15120.55912306529,
+              "to": 15104.839316692565
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "412900000020",
+          "label": "Hunters Ridge Conservation Property",
+          "fields": {
+            "ACREAGE": {
+              "from": 209.17556424,
+              "to": 210.9863421
+            },
+            "Shape.STArea()": {
+              "from": 9111004.984423,
+              "to": 9163127.5531
+            },
+            "Shape.STLength()": {
+              "from": 21720.5737997398,
+              "to": 21749.380468573596
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "412900000021",
+          "label": "Hunters Ridge Conservation Property",
+          "fields": {
+            "ACREAGE": {
+              "from": 15.54574119,
+              "to": 15.00002969
+            },
+            "Shape.STArea()": {
+              "from": 677231.825165,
+              "to": 656625.9163
+            },
+            "Shape.STLength()": {
+              "from": 3962.49770166412,
+              "to": 3895.0097345110603
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "412900000022",
+          "label": "Hunters Ridge Conservation Property",
+          "fields": {
+            "ACREAGE": {
+              "from": 5.59628664,
+              "to": 5.83274032
+            },
+            "Shape.STArea()": {
+              "from": 243836.2711395,
+              "to": 278287.0542
+            },
+            "Shape.STLength()": {
+              "from": 5320.61274812967,
+              "to": 5309.479878173378
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "413100000020",
+          "label": "Tiger Bay State Forest",
+          "fields": {
+            "ACREAGE": {
+              "from": 641.06196976,
+              "to": 636.36985051
+            },
+            "Shape.STArea()": {
+              "from": 27924259.310583,
+              "to": 27720270.6883
+            },
+            "Shape.STLength()": {
+              "from": 21694.970138273642,
+              "to": 21618.803534164865
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "4231000000A0",
+          "label": "Hand Avenue Mitigation",
+          "fields": {
+            "ACREAGE": {
+              "from": 2.1785437,
+              "to": 2.25466892
+            },
+            "Shape.STArea()": {
+              "from": 94897.363651,
+              "to": 92901.1262
+            },
+            "Shape.STLength()": {
+              "from": 1387.5587518394586,
+              "to": 1394.232763160006
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "4231000000B0",
+          "label": "Hand Avenue Mitigation",
+          "fields": {
+            "ACREAGE": {
+              "from": 0.41417918,
+              "to": 0.36181597
+            },
+            "Shape.STArea()": {
+              "from": 18041.645209,
+              "to": 15764.0196
+            },
+            "Shape.STLength()": {
+              "from": 699.09242356475,
+              "to": 666.4821607298205
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "4231000000C0",
+          "label": "Hand Avenue Mitigation",
+          "fields": {
+            "ACREAGE": {
+              "from": 1.08853379,
+              "to": 0.9916573
+            },
+            "Shape.STArea()": {
+              "from": 47416.5318555,
+              "to": 43114.2808
+            },
+            "Shape.STLength()": {
+              "from": 1035.22391167905,
+              "to": 1009.7923845416267
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "423201020170",
+          "label": "Small Lot Acquisition",
+          "fields": {
+            "ACREAGE": {
+              "from": 0.19649551,
+              "to": 0.20052448
+            },
+            "URL": {
+              "from": "https://www.volusia.org/services/community-services/resource-stewardship/volusia-forever-small-lot-acquisition-program.stml",
+              "to": null
+            },
+            "Shape.STArea()": {
+              "from": 8559.344326,
+              "to": 8734.8463
+            },
+            "Shape.STLength()": {
+              "from": 373.9979727580536,
+              "to": 377.44442964052104
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "423801400010",
+          "label": "Riverbend Nature Park Addition",
+          "fields": {
+            "ACREAGE": {
+              "from": 18.605247,
+              "to": 18.9699515
+            },
+            "Shape.STArea()": {
+              "from": 810444.5591905,
+              "to": 816591.8355
+            },
+            "Shape.STLength()": {
+              "from": 4342.768557350696,
+              "to": 4364.896780675818
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "423900000020",
+          "label": "Northside",
+          "fields": {
+            "ACREAGE": {
+              "from": 13.02170891,
+              "to": 13.34617349
+            },
+            "Shape.STArea()": {
+              "from": 567225.6402845,
+              "to": 656735.13005
+            },
+            "Shape.STLength()": {
+              "from": 5896.9374723162355,
+              "to": 5858.575616263548
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "423900000040",
+          "label": "Northside",
+          "fields": {
+            "ACREAGE": {
+              "from": 10.08169787,
+              "to": 9.57580193
+            },
+            "Shape.STArea()": {
+              "from": 439158.7590165,
+              "to": 419825.3247
+            },
+            "Shape.STLength()": {
+              "from": 4051.8790411104583,
+              "to": 3958.1605060052925
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "423900000070",
+          "label": "Tomoka State Park",
+          "fields": {
+            "ConservationArea": {
+              "from": 114546.72693244,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 2.62964153,
+              "to": 2.62292094
+            },
+            "Acquisition_Area": {
+              "from": " ",
+              "to": null
+            },
+            "Shape.STArea()": {
+              "from": 114546.665863,
+              "to": 114254.43625
+            },
+            "Shape.STLength()": {
+              "from": 1447.9977543218686,
+              "to": 1455.344362620961
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "424004000040",
+          "label": "Tomoka State Park",
+          "fields": {
+            "ACREAGE": {
+              "from": 20.85071581,
+              "to": 20.66006166
+            },
+            "Shape.STArea()": {
+              "from": 908257.180523,
+              "to": 899952.28605
+            },
+            "Shape.STLength()": {
+              "from": 5334.313256278628,
+              "to": 5326.469639648895
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "470100000020",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 395.53366561,
+              "to": 396.80658283
+            },
+            "Shape.STArea()": {
+              "from": 17229055.811886,
+              "to": 17284894.74795
+            },
+            "Shape.STLength()": {
+              "from": 19307.653390047457,
+              "to": 19417.991169070625
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "470100000030",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 1342425.46241947,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 30.81797135,
+              "to": 28.23260184
+            },
+            "Shape.STArea()": {
+              "from": 1342431.7974925,
+              "to": 1229812.136
+            },
+            "Shape.STLength()": {
+              "from": 4669.463179678942,
+              "to": 4511.940023651187
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "470100000040",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 1481654.32114058,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 34.01423893,
+              "to": 39.24644372
+            },
+            "Shape.STArea()": {
+              "from": 1481679.531952,
+              "to": 1709575.0886
+            },
+            "Shape.STLength()": {
+              "from": 5429.559478700162,
+              "to": 5577.405521155594
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "470101000020",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 323.62457701,
+              "to": 329.52345452
+            },
+            "Shape.STArea()": {
+              "from": 14097086.5745635,
+              "to": 14354041.67895
+            },
+            "Shape.STLength()": {
+              "from": 25584.788956613233,
+              "to": 26412.79832631844
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "470101000030",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 2833.42343736,
+              "to": 2812.67392649
+            },
+            "Shape.STArea()": {
+              "from": 123418213.772571,
+              "to": 122514255.5953
+            },
+            "Shape.STLength()": {
+              "from": 105890.80521317267,
+              "to": 105652.65337327616
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "470101000031",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 1781.95200106,
+              "to": 1787.79419908
+            },
+            "Shape.STArea()": {
+              "from": 77621904.8612915,
+              "to": 77879800.5634
+            },
+            "Shape.STLength()": {
+              "from": 95377.38304498553,
+              "to": 95423.63137312069
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "470101002360",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 1.7549957,
+              "to": 1.10803449
+            },
+            "Shape.STArea()": {
+              "from": 76447.612478,
+              "to": 48265.98225
+            },
+            "Shape.STLength()": {
+              "from": 2237.0491061574176,
+              "to": 1566.1238180099788
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "470101003110",
+          "label": "Lake George State Forest",
+          "fields": {
+            "ACREAGE": {
+              "from": 92.8622483,
+              "to": 92.99995849
+            },
+            "Shape.STArea()": {
+              "from": 4045649.822546,
+              "to": 4051380.8111
+            },
+            "Shape.STLength()": {
+              "from": 9721.23717461085,
+              "to": 9723.31079757398
+            }
+          },
+          "geometry_changed": true
+        }
+      ],
+      "rekeyed": []
+    },
+    "parcel_ownership": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "key": "921300000010",
+          "label": "DEEP CREEK RESERVE LLC",
+          "fields": {
+            "TRACKED_AS": {
+              "from": "applicant",
+              "to": "applicant,conservation"
+            }
+          },
+          "geometry_changed": false
+        },
+        {
+          "key": "921300000030",
+          "label": "DEEP CREEK RESERVE LLC",
+          "fields": {
+            "TRACKED_AS": {
+              "from": "applicant",
+              "to": "applicant,conservation"
+            }
+          },
+          "geometry_changed": false
+        },
+        {
+          "key": "921301010010",
+          "label": "DEEP CREEK RESERVE LLC",
+          "fields": {
+            "TRACKED_AS": {
+              "from": "applicant",
+              "to": "applicant,conservation"
+            }
+          },
+          "geometry_changed": false
+        },
+        {
+          "key": "921301040010",
+          "label": "DEEP CREEK RESERVE LLC",
+          "fields": {
+            "TRACKED_AS": {
+              "from": "applicant",
+              "to": "applicant,conservation"
+            }
+          },
+          "geometry_changed": false
+        }
+      ],
+      "rekeyed": []
+    }
+  }
+}
