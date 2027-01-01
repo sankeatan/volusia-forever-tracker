@@ -1,0 +1,997 @@
+{
+  "date": "2027-01-01",
+  "compared": {
+    "from": "2026-12-31",
+    "to": "2027-01-01"
+  },
+  "total": 44,
+  "layers": {
+    "conservation_lands": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "key": "470200000020",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 575413.74614104,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 13.2097348,
+              "to": 12.43182511
+            },
+            "Shape.STArea()": {
+              "from": 575413.746141,
+              "to": 541530.302
+            },
+            "Shape.STLength()": {
+              "from": 3587.573578546408,
+              "to": 3575.486277936875
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "471400000010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 170.07382766,
+              "to": 162.91161249
+            },
+            "Shape.STArea()": {
+              "from": 7408415.9330535,
+              "to": 7102250.4826
+            },
+            "Shape.STLength()": {
+              "from": 17071.42932329655,
+              "to": 16442.978486368174
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "472400000020",
+          "label": "2012 JLS Holdings LLC",
+          "fields": {
+            "ACREAGE": {
+              "from": 130.49440994,
+              "to": 129.7905477
+            },
+            "Shape.STArea()": {
+              "from": 5684336.4971,
+              "to": 5653676.25765
+            },
+            "Shape.STLength()": {
+              "from": 10237.129617472447,
+              "to": 10247.246700127078
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "472400000040",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 3607823.93637558,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 82.82457226,
+              "to": 80.37808868
+            },
+            "Shape.STArea()": {
+              "from": 3607828.9052145,
+              "to": 3501269.5428
+            },
+            "Shape.STLength()": {
+              "from": 7974.840738344295,
+              "to": 7929.6820040018965
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "472400000050",
+          "label": "2012 JLS Holdings LLC",
+          "fields": {
+            "ACREAGE": {
+              "from": 205.72777314,
+              "to": 203.60431021
+            },
+            "Shape.STArea()": {
+              "from": 8961501.7981125,
+              "to": 8869003.7528
+            },
+            "Shape.STLength()": {
+              "from": 14484.43155630382,
+              "to": 14123.193904469676
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "472500000010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 433.31830855,
+              "to": 425.83731166
+            },
+            "Shape.STArea()": {
+              "from": 18875345.520221,
+              "to": 18549473.29605
+            },
+            "Shape.STLength()": {
+              "from": 19647.82624331108,
+              "to": 18617.184323690162
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "473600000020",
+          "label": "Lake George State Forest",
+          "fields": {
+            "ACREAGE": {
+              "from": 207.79935335,
+              "to": 206.07898602
+            },
+            "Shape.STArea()": {
+              "from": 9051739.8320035,
+              "to": 8976800.6311
+            },
+            "Shape.STLength()": {
+              "from": 22839.598206825784,
+              "to": 13279.177476665456
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "474300000010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 600.77936223,
+              "to": 593.75050145
+            },
+            "Shape.STArea()": {
+              "from": 26169949.018773,
+              "to": 25863771.843
+            },
+            "Shape.STLength()": {
+              "from": 21380.97128357494,
+              "to": 21275.545622470465
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "480600000090",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 42.90633777,
+              "to": 39.33986812
+            },
+            "URL": {
+              "from": "https://www.volusia.org/services/community-services/resource-stewardship/land-management/conservation-lands-map/lake-george-forest-and-wildlife-conservation-area.stml",
+              "to": null
+            },
+            "Shape.STArea()": {
+              "from": 1868767.559837,
+              "to": 1713644.6552
+            },
+            "Shape.STLength()": {
+              "from": 5477.324132074357,
+              "to": 5236.904872778817
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "480600000100",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 2627324.08111796,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 60.31530281,
+              "to": 61.96258869
+            },
+            "Shape.STArea()": {
+              "from": 2627126.398642,
+              "to": 2699090.3633
+            },
+            "Shape.STLength()": {
+              "from": 6634.022180868253,
+              "to": 6763.118454663414
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "480600000120",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 3.03477514,
+              "to": 3.09897601
+            },
+            "Shape.STArea()": {
+              "from": 132199.6653495,
+              "to": 134991.39485
+            },
+            "Shape.STLength()": {
+              "from": 2844.4234840433787,
+              "to": 2900.4184467717446
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "480700000020",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 1750214.79973634,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 40.17956383,
+              "to": 39.73362114
+            },
+            "Shape.STArea()": {
+              "from": 1749979.156652,
+              "to": 1730796.5367
+            },
+            "Shape.STLength()": {
+              "from": 5293.069281188177,
+              "to": 5262.657302262761
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "480700000030",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 1831386.05883506,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 42.04300699,
+              "to": 39.73398252
+            },
+            "Shape.STArea()": {
+              "from": 1831104.1565235,
+              "to": 1730812.2787
+            },
+            "Shape.STLength()": {
+              "from": 5413.104985467569,
+              "to": 5262.860726955651
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "480700000040",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 706926.71177362,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 16.22886913,
+              "to": 26.88950664
+            },
+            "Shape.STArea()": {
+              "from": 706511.444791,
+              "to": 1171306.90935
+            },
+            "Shape.STLength()": {
+              "from": 6304.780356164841,
+              "to": 8336.10370723312
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "481600000070",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 9650232.13105248,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 221.53973214,
+              "to": 221.20382091
+            },
+            "Shape.STArea()": {
+              "from": 9650466.9786645,
+              "to": 9635638.4387
+            },
+            "Shape.STLength()": {
+              "from": 15299.75229529322,
+              "to": 15263.179059525813
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "481900000030",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 2585489.95972709,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 59.35491969,
+              "to": 60.80585184
+            },
+            "Shape.STArea()": {
+              "from": 2585489.205075,
+              "to": 2648702.9063
+            },
+            "Shape.STLength()": {
+              "from": 7936.361873072185,
+              "to": 7971.88822445934
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001010010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 115543.70495701,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 2.65252909,
+              "to": 2.58244473
+            },
+            "Shape.STArea()": {
+              "from": 115559.797127,
+              "to": 112491.29225
+            },
+            "Shape.STLength()": {
+              "from": 1824.0980944014327,
+              "to": 1799.9065532295524
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001020010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 115853.27119499,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 2.65963578,
+              "to": 2.58259187
+            },
+            "Shape.STArea()": {
+              "from": 115825.774119,
+              "to": 112497.70165
+            },
+            "Shape.STLength()": {
+              "from": 1821.9203758099488,
+              "to": 1799.9361416269473
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001020070",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 5450.787487,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.12513336,
+              "to": 0.1147752
+            },
+            "Shape.STArea()": {
+              "from": 5450.7005185,
+              "to": 4999.6078
+            },
+            "Shape.STLength()": {
+              "from": 311.3233125258064,
+              "to": 299.99098298419614
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001030010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 107502.43514051,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 2.4679262,
+              "to": 2.41029468
+            },
+            "Shape.STArea()": {
+              "from": 107496.104493,
+              "to": 104992.4364
+            },
+            "Shape.STLength()": {
+              "from": 2028.4669159359664,
+              "to": 1999.9063541493376
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001040010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 123433.46088649,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 2.83365369,
+              "to": 2.7546535
+            },
+            "Shape.STArea()": {
+              "from": 123412.128492,
+              "to": 119992.70655
+            },
+            "Shape.STLength()": {
+              "from": 1618.8468594745882,
+              "to": 1599.956068445175
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001060370",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 2436.42436,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.05593283,
+              "to": 0.05738362
+            },
+            "Shape.STArea()": {
+              "from": 2436.42436,
+              "to": 2499.6307
+            },
+            "Shape.STLength()": {
+              "from": 252.74910438929246,
+              "to": 250.0007345305757
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001060450",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 2332.83172051,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.05355466,
+              "to": 0.05738048
+            },
+            "Shape.STArea()": {
+              "from": 2332.8317205,
+              "to": 2499.4935
+            },
+            "Shape.STLength()": {
+              "from": 249.8727084900446,
+              "to": 249.99045153457192
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001070150",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 15146.18433299,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.34770994,
+              "to": 0.34433497
+            },
+            "Shape.STArea()": {
+              "from": 15142.5464455,
+              "to": 14999.23135
+            },
+            "Shape.STLength()": {
+              "from": 501.65307315715324,
+              "to": 499.99186741687424
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001090010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 123428.493513,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 2.83353965,
+              "to": 2.75467594
+            },
+            "Shape.STArea()": {
+              "from": 123443.7255175,
+              "to": 119993.68405
+            },
+            "Shape.STLength()": {
+              "from": 1618.8422240313216,
+              "to": 1599.93550305642
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001100010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 103335.93404349,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 2.37227611,
+              "to": 2.29548691
+            },
+            "Shape.STArea()": {
+              "from": 103348.065371,
+              "to": 99991.40995
+            },
+            "Shape.STLength()": {
+              "from": 1822.9665322408412,
+              "to": 1799.965843454605
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001100130",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 9979.87144151,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.22910724,
+              "to": 0.22955308
+            },
+            "Shape.STArea()": {
+              "from": 9980.8932235,
+              "to": 9999.3323
+            },
+            "Shape.STLength()": {
+              "from": 399.6481367504507,
+              "to": 399.9909973006137
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001110010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 246852.03762151,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 5.66696568,
+              "to": 5.50921931
+            },
+            "Shape.STArea()": {
+              "from": 246886.894369,
+              "to": 239981.59305
+            },
+            "Shape.STLength()": {
+              "from": 3237.8118259203547,
+              "to": 3199.8915995035354
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001130010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 118479.85950401,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 2.71993419,
+              "to": 2.6397926
+            },
+            "Shape.STArea()": {
+              "from": 118501.017928,
+              "to": 114989.36545
+            },
+            "Shape.STLength()": {
+              "from": 1823.1283890011116,
+              "to": 1799.9462655416344
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001140010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 246866.84159702,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 5.66730553,
+              "to": 5.50927858
+            },
+            "Shape.STArea()": {
+              "from": 246824.15795,
+              "to": 239984.17485
+            },
+            "Shape.STLength()": {
+              "from": 3237.6947437630147,
+              "to": 3199.941298285536
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001160010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 94994.06097649,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 2.18077229,
+              "to": 2.12342613
+            },
+            "Shape.STArea()": {
+              "from": 94992.700163,
+              "to": 92496.4421
+            },
+            "Shape.STLength()": {
+              "from": 2026.1322176301894,
+              "to": 1999.9766194600818
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001170010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 110536.973284,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 2.53758989,
+              "to": 2.4677972
+            },
+            "Shape.STArea()": {
+              "from": 110557.1372805,
+              "to": 107497.24615
+            },
+            "Shape.STLength()": {
+              "from": 1720.1518487021556,
+              "to": 1699.9955425147257
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001180010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "MANAGER": {
+              "from": "County of Volusia Resource Stewardship",
+              "to": "County of Volusia"
+            },
+            "ConservationArea": {
+              "from": 120575.98166149,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 2.76805473,
+              "to": 2.69718074
+            },
+            "Shape.STArea()": {
+              "from": 120595.238354,
+              "to": 117489.1931
+            },
+            "Shape.STLength()": {
+              "from": 1820.1730858907863,
+              "to": 1799.937158721149
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001190010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 0.76412554,
+              "to": 0.74607305
+            },
+            "Shape.STArea()": {
+              "from": 33285.308609,
+              "to": 32498.94195
+            },
+            "Shape.STLength()": {
+              "from": 857.202271875683,
+              "to": 850.0123653025133
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001190190",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 53979.9398215,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 1.23921386,
+              "to": 1.20519924
+            },
+            "Shape.STArea()": {
+              "from": 53984.9762595,
+              "to": 52498.4788
+            },
+            "Shape.STLength()": {
+              "from": 957.7953112931464,
+              "to": 950.0029529239591
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001200010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 123428.33293151,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 2.83353597,
+              "to": 2.75456677
+            },
+            "Shape.STArea()": {
+              "from": 123443.425607,
+              "to": 119988.92865
+            },
+            "Shape.STLength()": {
+              "from": 1618.8413027076945,
+              "to": 1599.9166488698133
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001210010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 65783.1694185,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 1.51017981,
+              "to": 1.37667205
+            },
+            "Shape.STArea()": {
+              "from": 65875.4807365,
+              "to": 59967.8346
+            },
+            "Shape.STLength()": {
+              "from": 1428.5608503696797,
+              "to": 1399.9030482061103
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001220050",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 10657.68391251,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.24466774,
+              "to": 0.22924741
+            },
+            "Shape.STArea()": {
+              "from": 10657.496162,
+              "to": 9986.01715
+            },
+            "Shape.STLength()": {
+              "from": 412.9637859989891,
+              "to": 399.7310408529385
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001220100",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ACREAGE": {
+              "from": 0.90474338,
+              "to": 0.85968465
+            },
+            "Shape.STArea()": {
+              "from": 39410.6216905,
+              "to": 37447.8635
+            },
+            "Shape.STLength()": {
+              "from": 965.4839177164248,
+              "to": 949.703150680809
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001230050",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 10662.436036,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.24477683,
+              "to": 0.22954233
+            },
+            "Shape.STArea()": {
+              "from": 10660.308318,
+              "to": 9998.864
+            },
+            "Shape.STLength()": {
+              "from": 413.00833444166426,
+              "to": 399.9812524281433
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001230130",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 7918.86516001,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.18179286,
+              "to": 0.17217884
+            },
+            "Shape.STArea()": {
+              "from": 7915.948378,
+              "to": 7500.1101
+            },
+            "Shape.STLength()": {
+              "from": 359.76123475245856,
+              "to": 350.00107053001125
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001230200",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 42543.16422199,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 0.97666057,
+              "to": 0.97561275
+            },
+            "Shape.STArea()": {
+              "from": 42529.659392,
+              "to": 42497.6915
+            },
+            "Shape.STLength()": {
+              "from": 954.3686685369014,
+              "to": 949.9732876149837
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001240010",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 368471.35274847,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 8.45897215,
+              "to": 8.26397533
+            },
+            "Shape.STArea()": {
+              "from": 368560.141562,
+              "to": 359978.7653
+            },
+            "Shape.STLength()": {
+              "from": 5104.859576302324,
+              "to": 5049.828482875025
+            }
+          },
+          "geometry_changed": true
+        },
+        {
+          "key": "482001270030",
+          "label": "Lake George Forest and Wildlife Management Area",
+          "fields": {
+            "ConservationArea": {
+              "from": 495168.78912898,
+              "to": null
+            },
+            "ACREAGE": {
+              "from": 11.3675567,
+              "to": 11.13325596
+            },
+            "Shape.STArea()": {
+              "from": 495197.8647145,
+              "to": 484964.6296
+            },
+            "Shape.STLength()": {
+              "from": 6564.178321857745,
+              "to": 6499.813864380808
+            }
+          },
+          "geometry_changed": true
+        }
+      ],
+      "rekeyed": []
+    }
+  }
+}
